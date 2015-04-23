@@ -1,4 +1,4 @@
-Welcome to the open-fpga-nvm-src wiki!
+Welcome to the open-fpga-nvm wiki!
 
 [How to Setup](Setup)
 
