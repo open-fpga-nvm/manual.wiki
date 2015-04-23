@@ -1,5 +1,5 @@
 Welcome to the open-fpga-nvm-src wiki!
 
-[How to Setup](../Setup)
+[How to Setup](Setup)
 
-[System structure](../Structure)
+[System structure](Structure)
