@@ -3,8 +3,8 @@
 
 ### Tools and Tutorials
 1. [Install PCB Artist](http://www.4pcb.com/free-pcb-layout-software/?gclid=COGniuG9j8UCFQopaQodQUgAnw)
-1. Helpful PCB tutorial
-1. Component search: Digikey, Amazon, Micron-distributors, Everspin-distributors
+1. [Helpful PCB tutorial](http://server.ibfriedrich.com/wiki/ibfwikien/images/d/da/PCB_Layout_Tutorial_e.pdf)
+1. Component search: [Digikey](http://www.digikey.com/), [Amazon](http://www.amazon.com/), [Micron-distributors](http://www.micron.com/support/how-to-buy/authorized-distributors), [Everspin-distributors](http://www.everspin.com/sales#tab_dis-na)
 1. Calculators
     * Trace Width
     * Power Consumptions
