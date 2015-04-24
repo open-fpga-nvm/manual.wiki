@@ -7,8 +7,8 @@
 1. Component search: [Digikey](http://www.digikey.com/), [Amazon](http://www.amazon.com/), [Micron-distributors](http://www.micron.com/support/how-to-buy/authorized-distributors), [Everspin-distributors](http://www.everspin.com/sales#tab_dis-na)
 1. Calculators
     * [Trace Width](http://www.4pcb.com/trace-width-calculator.html)
-    * Power Consumptions
-    * Unit Converters
+    * [Unit Converters](http://www.4pcb.com/metric-converter.html)
+    * [Other](http://daycounter.com/Calculators/)
 
 ### Daughter Board Design
 1. Daughter Board Component
