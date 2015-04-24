@@ -6,7 +6,7 @@
 1. [Helpful PCB tutorial](http://server.ibfriedrich.com/wiki/ibfwikien/images/d/da/PCB_Layout_Tutorial_e.pdf)
 1. Component search: [Digikey](http://www.digikey.com/), [Amazon](http://www.amazon.com/), [Micron-distributors](http://www.micron.com/support/how-to-buy/authorized-distributors), [Everspin-distributors](http://www.everspin.com/sales#tab_dis-na)
 1. Calculators
-    * Trace Width
+    * [Trace Width](http://www.4pcb.com/trace-width-calculator.html)
     * Power Consumptions
     * Unit Converters
 
