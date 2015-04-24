@@ -7,7 +7,7 @@
 # FPGA and Daughter board
 1. Nexys3
 1. PCBA design for daughter board
-    * PCBA
+    * [PCBA](PCB Design)
     * Memory Slot
     * Etc. : Header, Connectors
 
