@@ -6,10 +6,10 @@ This Memory Empirical Data Generator, is to serve the purpose to collect Empiric
 ##Objective
 This open scheme has been developed to generate exhaustive, empirical data of emerging non-volatile memory in a configured, programmable FPGA based hardware prototype in order to serve the area in research on memories especially non-volatile type. This memory-characterizing platform is able to provide the prescribed archive to extract the intrinsic parameters of various Nonvolatile memories; Such as:
 
-     * Latency
-     * Power Consumption
-     * Retention time
-     * Non-Volatility
+     + Latency
+     + Power Consumption
+     + Retention time
+     + Non-Volatility
 
 
  
