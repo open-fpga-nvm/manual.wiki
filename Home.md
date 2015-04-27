@@ -21,10 +21,8 @@ CAMELAB Memory Empirical Data Generator **NVM-CHARADE** is targeting to achieve 
 1. 2nS precision in timing measurement
 1. 10 mWatt on 1ms time elapse precision in power measurement
 1. Full access to Memory-DUT, 100% place and pattern checkable 
-1. Total user control
 1. Test time: 1K data /sec
 1. Controller size<10K gates
-1. Keyboard interface with software access
 1. 7-segment LED displaying test status
 1. Auto characteristic plot extraction according to user’s instruction
 1. Hardware Prototype: Configurable controller design in Verilog HDL, easily reconfigurable for system level analysis or mimic any issues
