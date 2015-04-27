@@ -13,23 +13,22 @@ This open scheme has been developed to generate exhaustive, empirical data of em
 
 ##Features 
 CAMELAB Memory Empirical Data Generator **NVM-CHARADE** is targeting to achieve the features of 
-### Tools and Tutorials
 1. MRAM, PCM and Nand-flash-TLC Characterization
 1. Option to test access speed, non-volatility, standby or active power
 1. Synchronous single or burst or chunk DUT access with adjustable read or write latency @ 500MHz clock speed.
- 	1. Able to Process 40 high speed I/O control to the DUT
- 	1. 2nS precision in timing measurement
- 	1. 10 mWatt on 1ms time elapse precision in power measurement
- 	1. Full access to Memory-DUT, 100% place and pattern checkable 
- 	1. Total user control
- 	1. Test time: 1K data /sec
- 	1. Controller size<10K gates
- 	1. Keyboard interface with software access
- 	1. 7-segment LED displaying test status
- 	1. Auto characteristic plot extraction according to user’s instruction
- 	1. Hardware Prototype: Configurable controller design in Verilog HDL, easily reconfigurable for system level analysis or mimic any issues
- 	1. Auto Latency detection
- 	1. Auto power measurement
+1. Able to Process 40 high speed I/O control to the DUT
+1. 2nS precision in timing measurement
+1. 10 mWatt on 1ms time elapse precision in power measurement
+1. Full access to Memory-DUT, 100% place and pattern checkable 
+1. Total user control
+1. Test time: 1K data /sec
+1. Controller size<10K gates
+1. Keyboard interface with software access
+1. 7-segment LED displaying test status
+1. Auto characteristic plot extraction according to user’s instruction
+1. Hardware Prototype: Configurable controller design in Verilog HDL, easily reconfigurable for system level analysis or mimic any issues
+1. Auto Latency detection
+1. Auto power measurement
 
  
 
