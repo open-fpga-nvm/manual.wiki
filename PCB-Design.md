@@ -30,7 +30,9 @@
 1. VHDCI Expansion in Nexys3 for Spartan-6
 
 ### Memory:Spartan6 connection
+    
     * MRAM
     * TLC-Nand
     * PCM
+
 
