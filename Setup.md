@@ -12,7 +12,7 @@ Customized Daughter board has been designed depending on the memory type so that
 
 # FPGA and Daughter board
 1. [FPGA: Nexys3](Set up FPGA)
-1. Daughter board(PCB Design)
+1. [Daughter board](PCB Design)
    
 # Experiment
 1. Button A = reset
