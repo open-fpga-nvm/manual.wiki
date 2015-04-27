@@ -30,6 +30,7 @@ CAMELAB Memory Empirical Data Generator **NVM-CHARADE** is targeting to achieve 
 1. Auto Latency detection
 1. Auto power measurement
 1. Operable in two practical mode
+
 * User interactive mode 
 * Speed-test Mode 
  
