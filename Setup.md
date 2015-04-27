@@ -5,7 +5,7 @@
 1. Download to Nexys3 board
 
 # FPGA and Daughter board
-1. Nexys3
+1. [FPGA: Nexys3](Set up FPGA)
 1. Daughter board
     * [PCB](PCB Design)
     * Memory Slot
