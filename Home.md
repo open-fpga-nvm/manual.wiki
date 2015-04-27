@@ -2,36 +2,36 @@ Welcome to the open-fpga-nvm wiki!
 
 #NVM-CHARADE
 ##Overview
-NVM-CHARADE is Memory Empirical Data Generator, is to serve the purpose to collect Empirical Data of new generation memory chip such as Everspin’s MRAM, Numonyx PCM, Micron’s Nand-Flash and so on. This wiki is for a complete navigated guidance, from set up to data-collection. This precedent work is developing under Computer Architecture Memory system LAB (CAMELAB) of Dr. Jung at University of Texas at Dallas to establish a comprehensive scheme to test, characterize and evaluate the emerging memory technologies, which will serve in anticipated research to build model as well as system in order to leverage the advantages of different memory technologies for particular or universal application.
+NVM-CHARADE is a Memory Empirical Data Generator, designed to serve the purpose to collect Empirical Data of new generation memory chip such as Everspin’s MRAM, Numonyx PCM, Micron’s Nand-Flash and so on. This wiki is for a complete navigated guidance, from set up to data-collection. This precedent work is developing under Computer Architecture Memory system LAB (CAMELAB) of Dr. Jung at University of Texas at Dallas to establish a comprehensive scheme to test, characterize and evaluate the emerging memory technologies, which will serve in anticipated research to build model as well as system in order to leverage the advantages of different memory technologies for particular or universal application.
 ##Objective
 This open scheme has been developed to generate exhaustive, empirical data of emerging non-volatile memory in a configured, programmable FPGA based hardware prototype in order to serve the area in research on memories especially non-volatile type. This memory-characterizing platform is able to provide the prescribed archive to extract the intrinsic **parameters** of various Nonvolatile memories; Such as:
-
-     + Latency
-     + Power Consumption
-     + Retention time
-     + Non-Volatility
++ Latency
++ Power Consumption
++ Retention time
++ Non-Volatility
++ Endurance
+     
 
 ##Features 
 CAMELAB Memory Empirical Data Generator **NVM-CHARADE** is targeting to achieve the features of 
 
 1. MRAM, PCM and Nand-flash-TLC Characterization
-1. Option to test access speed, non-volatility, standby or active power
-1. Synchronous single or burst or chunk DUT access with adjustable read or write latency @ 500MHz clock speed.
+1. Option to test access speed, non-volatility, standby or active power, retention time and endurance.
+1. Synchronous, single, burst or chunk DUT access with adjustable read or write latency @ 500MHz clock speed.
 1. Able to Process 40 high speed I/O control to the DUT
 1. 2nS precision in timing measurement
 1. 10 mWatt on 1ms time elapse precision in power measurement
 1. Full access to Memory-DUT, 100% place and pattern checkable 
 1. Test time: 1K data /sec
-1. Controller size<10K gates
+1. Controller size <10K gates
 1. 7-segment LED displaying test status
 1. Auto characteristic plot extraction according to user’s instruction
 1. Hardware Prototype: Configurable controller design in Verilog HDL, easily reconfigurable for system level analysis or mimic any issues
 1. Auto Latency detection
 1. Auto power measurement
 1. Operable in two practical mode
-
-    * User interactive mode 
-    * Speed-test Mode 
+* User interactive mode 
+* Speed-test Mode 
  
 
 [How to Setup](Setup)
