@@ -1,9 +1,9 @@
 # Hardware Set up
 The whole scheme has been evolved the apparatus of:
 
-1.FPGA Development Boards: Nexys-3 
-1.Daughter Board
-1.PC, Accessories and connectors
+1. FPGA Development Boards: Nexys-3 
+1. Daughter Board
+1. PC, Accessories and connectors
 	
 
 The Nexys3 is a ready-to-use digital circuit development platform based on the Xilinx Spartan-6 LX16 FPGA.  In addition it also have relevant peripherals including 32Mbytes Phase Change nonvolatile memory, a 10/100 Ethernet PHY, 16Mbytes of Cellular RAM, USB-UART, USB host port for mice and keyboards, and high-speed expansion connector, 4-digit seven-segment display, 100MHz CMOS oscillator, Adept USB port, power jacks and so on; but only bolded ones are used in our particular case. Nexys-3 board was exploited in order to design the distinct memory controller for the purpose to extract the device characteristic in an optimized efficient way. For more information on nexys3 please visit: http://www.digilentinc.com/Data/Products/NEXYS3/
