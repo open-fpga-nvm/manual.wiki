@@ -13,7 +13,7 @@ This open scheme has been developed to generate exhaustive, empirical data of em
 
 ##Features 
 CAMELAB Memory Empirical Data Generator **NVM-CHARADE** is targeting to achieve the features of 
-###
+###x
  	1. MRAM, PCM and Nand-flash-TLC Characterization
  	1. Option to test access speed, non-volatility, standby or active power
  	1. Synchronous single or burst or chunk DUT access with adjustable read or write latency @ 500MHz clock speed.
