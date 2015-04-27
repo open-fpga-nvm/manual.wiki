@@ -30,7 +30,10 @@ CAMELAB Memory Empirical Data Generator **NVM-CHARADE** is targeting to achieve 
 1. Hardware Prototype: Configurable controller design in Verilog HDL, easily reconfigurable for system level analysis or mimic any issues
 1. Auto Latency detection
 1. Auto power measurement
+1. Operable in two practical mode
 
+    * User interactive mode 
+    * Speed-test Mode 
  
 
 [How to Setup](Setup)
