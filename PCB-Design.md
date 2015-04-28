@@ -13,7 +13,8 @@ This demonstration is for the beginners; you may like to skip this part and dire
 
 For beginners like me I got to go through following questions, procedures, steps and have learnt from my own mistake.  
 1. **Why we need PCB:** Well, our purpose is simply to connect the NVM to the controller, simple breadboard could serve the purpose. And you may use breadboard or universal board depending on your connectors and pin type, but it will make the connections, debug complex and harden more with huge number of I/O's. For example, think about you are connecting 8 numbers of MR2A16A MRAMs, which means 8x40=320 I/O's. 
-In our case, we are using VHDCI and SATA connectors which is very hard to connect in breadboard or any universal board, whereas PCB will make our life easier.  
+In our case, we are using VHDCI and SATA connectors which is very hard to connect in breadboard or any universal board, whereas PCB will make our life easier. 
+1.  
 
 
 ## Tools and Tutorials
