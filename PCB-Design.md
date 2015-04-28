@@ -1,7 +1,10 @@
 #NVM Daughter Board
 Custom Printed Circuit Daughter Board for proper connection with memory controller!
 
-This short guidance will direct you from select to layout your own PCB for the NVM you need to connect to your memory controller  in no time. If you are using  i) nexys-3 FPGA development board for your memory controller and its VHDCI expansion for connecting your NVM and ii) the same NVM like ours: [MRAM-MR2A16A](www.everspin.com/getdatasheet/MR2A16A), [TLC-NandFlash-MT29F64G08EBAA], you may directly use our gerber files, and the components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about the purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
+This short guidance will direct you from selection to layout your own PCB for the NVM you need to connect to your memory controller  in no time. If you are using  
+i) nexys-3 FPGA development board for your memory controller and its VHDCI expansion for connecting your NVM and 
+ii) the same NVM like ours: [MRAM-MR2A16A](www.everspin.com/getdatasheet/MR2A16A), TLC-NandFlash-MT29F64G08EBAA 
+you may directly use our gerber files, and the components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about the purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
 
 ##Demonstration
 This demonstration is for the beginners; you may like to skip this part and directly i) download PCB layout tool ii) design your PCB iii) make gerber file iv) order PCB v) select components vi) Assemble it. Da Da..... the whole process should not take more than a week, and for experts this is actually less than a day job to finish..... 
