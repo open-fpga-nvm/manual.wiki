@@ -9,14 +9,17 @@ This short guidance will direct you from selection to layout your own PCB, for t
 You may directly use our gerber files and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
 
 ##Demonstration
-This demonstration is for the beginners; you may like to skip this part and directly i) Download PCB layout tool ii) Select components iii) Draw Components iv) Design your PCB v) Make gerber file to place order (or manufacture on your own from the 1:1 layout) vi) Assemble it . Da Da..... The whole process should not take more than a week, and for experts this is actually less than a day job to finish.....   
+This demonstration is for the beginners; you may like to skip this part and directly i) Download PCB layout tool ii) Select components iii) Layout your PCB iv) Make gerber file to place order (or manufacture on your own from the 1:1 layout) v) Assemble it . Da Da..... The whole process should not take more than a week, and for experts this is actually less than a day job to finish.....   
 
 For beginners like me I got to go through following questions, procedures, steps and have learnt from my own mistake.  
 
-1. **Why we need PCB:** Well, our purpose is simply to connect the NVM to the controller, simple breadboard could serve the purpose. And you may use breadboard or universal board depending on your connectors and pin type, but it will make the connections, debug complex and harden more with huge number of I/O's. For example, think about you are connecting 8 numbers of MR2A16A MRAMs, which means 8x40=320 I/O's. 
-In our case, we are using VHDCI and SATA connectors which is very hard to connect in breadboard or any universal board, whereas PCB will make our life easier.  
- 
-1.  **PCB Manufacturer to choose:** In case you are not processing your own PCB, you should decide on the PCB manufacturing company. Here I consider four main things i) Precision, ii) Pace, ii) Pricing and iii)Production Delay. For example, we are using VHDCI connectors of 0.8 mm pitch, our circuit may run at 500 MHz, therefore who can serve these with minimum pricing and considerable turnaround time. As a beginner I also wanted to work with a company who can provide high level of customer support with quick response. We go with [Advance Circuits](http://www.4pcb.com), I recommend them for their unbroken assistance; and guess what, we have 1p0 success.
+1. **Why we need PCB:** Well, our purpose is simply to connect the NVM to the controller, simple breadboard could serve the purpose. And you may use breadboard or universal board depending on your connectors and pin type, but it will make the connections, debug complex and harden more with huge number of I/O's. For example, think about you are connecting 8 numbers of MR2A16A MRAMs, which means 8x40=320 I/O's. In our case, we are using VHDCI and SATA connectors which is very hard to connect in breadboard or any universal board, whereas PCB has made our life easier.  
+1. **PCB Manufacturer to choose:** In case you are not making your own PCB, you should decide on the PCB manufacturing company. Here I consider four main things i) Precision, ii) Pace, ii) Pricing and iii)Production Delay. For example, we are using VHDCI connectors of 0.8 mm pitch, our circuit may run at 500 MHz, therefore who can serve these with minimum pricing and considerable turnaround time. As a beginner I also wanted to work with a company who can provide high level of customer support with quick response. We go with [Advance Circuits](http://www.4pcb.com), I recommend them for their unbroken assistance; and guess what, we have 1p0 success.
+1. Download Tools
+1. Select Components
+1. Layout PCB
+1. Produce Gerber 
+1. Assemble
   
 ## Tools and Tutorials
 1. [Install PCB Artist](http://www.4pcb.com/free-pcb-layout-software/?gclid=COGniuG9j8UCFQopaQodQUgAnw)
