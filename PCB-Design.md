@@ -6,14 +6,15 @@ This short guidance will direct you from selection to layout your own PCB for th
 * Nexys-3 FPGA development board for your memory controller and its VHDCI expansion for connecting your NVM and 
 * NVM like ours: [MRAM-MR2A16A](www.everspin.com/getdatasheet/MR2A16A), TLC-NandFlash-MT29F64G08EBAA
  
-you may directly use our gerber files, and the components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about the purpose and type of each I/O, PCB Layout, components etc for assemble and connection. Either-way steps and procedures are common.  
+You may directly use our gerber files and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
 
 ##Demonstration
-This demonstration is for the beginners; you may like to skip this part and directly i) Download PCB layout tool ii) Design your PCB iii) Make gerber file iv) Order PCB v) Select components vi) Assemble it. Da Da..... the whole process should not take more than a week, and for experts this is actually less than a day job to finish..... 
+This demonstration is for the beginners; you may like to skip this part and directly i) Download PCB layout tool ii) Design your PCB iii) Make gerber file iv) Order PCB v) Select components vi) Assemble it. Da Da..... the whole process should not take more than a week, and for experts this is actually less than a day job to finish.....   
 
-For beginners like me I got to go through following questions, procedures, steps and have learnt from my own mistake.
+For beginners like me I got to go through following questions, procedures, steps and have learnt from my own mistake.  
 1. **Why we need PCB:** Well, our purpose is simply to connect the NVM to the controller, simple breadboard could serve the purpose. And you may use breadboard or universal board depending on your connectors and pin type, but it will make the connections, debug complex and harden more with huge number of I/O's. For example, think about you are connecting 8 numbers of MR2A16A MRAMs, which means 8x40=320 I/O's. 
-In our case, we are using VHDCI and SATA connectors which is very hard to connect in breadboard or any universal board, whereas PCB will make our life easier.
+In our case, we are using VHDCI and SATA connectors which is very hard to connect in breadboard or any universal board, whereas PCB will make our life easier.  
+
 
 ## Tools and Tutorials
 1. [Install PCB Artist](http://www.4pcb.com/free-pcb-layout-software/?gclid=COGniuG9j8UCFQopaQodQUgAnw)
