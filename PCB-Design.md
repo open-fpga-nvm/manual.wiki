@@ -1,20 +1,20 @@
 #NVM Daughter Board
 Custom Printed Circuit Daughter Board for proper connection with memory controller!
 
-This short guidance will direct you from selection to layout your own PCB for the NVM you need to connect to your memory controller  in no time. If you are using
+This short guidance will direct you from selection to layout your own PCB, for the NVM you need to connect to your memory controller in no time. If you are using development board and NVM like ours:
   
-* Nexys-3 FPGA development board for your memory controller and its VHDCI expansion for connecting your NVM and 
-* NVM like ours: [MRAM-MR2A16A](www.everspin.com/getdatasheet/MR2A16A), TLC-NandFlash-MT29F64G08EBAA
+* Nexys-3 FPGA development board to build the memory controller and its VHDCI expansion for connection to NVM  
+* [MRAM-MR2A16A](www.everspin.com/getdatasheet/MR2A16A), TLC-NandFlash-MT29F64G08EBAA as for NVM
  
 You may directly use our gerber files and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
 
 ##Demonstration
-This demonstration is for the beginners; you may like to skip this part and directly i) Download PCB layout tool ii) Design your PCB iii) Make gerber file iv) Order PCB v) Select components vi) Assemble it. Da Da..... the whole process should not take more than a week, and for experts this is actually less than a day job to finish.....   
+This demonstration is for the beginners; you may like to skip this part and directly i) Download PCB layout tool ii) Select components iii) Draw Components iv) Design your PCB v) Make gerber file to place order (or manufacture on your own from the 1:1 layout) vi) Assemble it . Da Da..... The whole process should not take more than a week, and for experts this is actually less than a day job to finish.....   
 
 For beginners like me I got to go through following questions, procedures, steps and have learnt from my own mistake.  
 1. **Why we need PCB:** Well, our purpose is simply to connect the NVM to the controller, simple breadboard could serve the purpose. And you may use breadboard or universal board depending on your connectors and pin type, but it will make the connections, debug complex and harden more with huge number of I/O's. For example, think about you are connecting 8 numbers of MR2A16A MRAMs, which means 8x40=320 I/O's. 
 In our case, we are using VHDCI and SATA connectors which is very hard to connect in breadboard or any universal board, whereas PCB will make our life easier. 
-1.  
+1.  **PCB Manufacturer to choose:** In case you are not processing your own PCB, you should decide on the PCB manufacturing company. Here I consider four main things i) Precision, ii) Pace, ii) Pricing and iii)Production Delay. For example, we are using VHDCI connectors of 0.8 mm pitch, our circuit may run at 500 MHz, therefore who can serve these with minimum pricing and considerable turnaround time. As a beginner I also wanted to work with a company who can provide high level of customer support with quick response. We go with [Advance Circuits](http://www.4pcb.com), I recommend them for their unbroken assistance; and guess what, we have 1p0 success.  
 
 
 ## Tools and Tutorials
