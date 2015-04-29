@@ -14,9 +14,11 @@ This demonstration is for the beginners; you may like to skip this part and dire
 
 For beginners like me I got to go through following questions, procedures, steps and have learnt from my own mistake.  
 
-1. **Why we need PCB** Well, our purpose is simply to connect the NVM to the controller, simple breadboard could serve the purpose. And you may use breadboard or universal board depending on your connectors and pin type, but it will make the connections, debug complex and harden more with huge number of I/O's. For example, think about you are connecting 8 numbers of MR2A16A MRAMs, which means 8x40=320 I/O's. In our case, we are using VHDCI and SATA connectors which is very hard to connect in breadboard or any universal board, whereas PCB has made our life simpler and easier.  
-1. **PCB Manufacturer to choose** In case you are not making your own PCB, you should decide on the PCB manufacturing company. Here I consider four main things i) Precision, ii) Pace, ii) Pricing and iii)Production Delay. For example, we are using VHDCI connectors of 0.8 mm pitch, our circuit may run at 500 MHz, therefore who can serve these with minimum pricing and considerable turnaround time. As a beginner I also wanted to work with a company who can provide high level of customer support with quick response. We go with [Advance Circuits](http://www.4pcb.com), I recommend them for their unbroken assistance; and guess what, we have 1p0 success. One more thing I like to mention, if you like to get rid of shipping and handling cost, you may like to find some in town. And I would like to try to manufacture it our own, and will give you update later on if we get success.
-1. **Download Tools** To chose tools you may look for 
+1. **Why we need PCB:** Well, our purpose is simply to connect the NVM to the controller, simple breadboard could serve the purpose. And you may use breadboard or universal board depending on your connectors and pin type, but it will make the connections, debug complex and harden more with huge number of I/O's. For example, think about you are connecting 8 numbers of MR2A16A MRAMs, which means 8x40=320 I/O's. In our case, we are using VHDCI and SATA connectors which is very hard to connect in breadboard or any universal board, whereas PCB has made our life simpler and easier. 
+ 
+1. **PCB Manufacturer to choose:** In case you are not making your own PCB, you should decide on the PCB manufacturing company. Here I consider four main things i) Precision, ii) Pace, ii) Pricing and iii)Production Delay. For example, we are using VHDCI connectors of 0.8 mm pitch, our circuit may run at 500 MHz, therefore who can serve these with minimum pricing and considerable turnaround time. As a beginner I also wanted to work with a company who can provide high level of customer support with quick response. We go with [Advance Circuits](http://www.4pcb.com), I recommend them for their unbroken assistance; and guess what, we have 1p0 success. One more thing I like to mention, if you like to get rid of shipping and handling cost, you may like to find some in town. And I would like to try to manufacture it our own, and will give you update later on if we get success.
+
+1. **Download Tools:** To chose tools you may look for 
  * Required PCB laout-precision and speed compatibility 
  * LVS check-ability 
  * Footprint wizard availability 
@@ -27,7 +29,9 @@ For beginners like me I got to go through following questions, procedures, steps
  * kernel compatibility, 
  * 3D view etc, and last but not the least 
  * Pricing 
+
 Among the most popular PCB layout tools today are Cadence Allegro, Mentor Graphics Pads,  Altium designer, Eagle etc. Among them only Eagle is Mac-compitible; only Allegro is capable for designing 10GHz range. Each may have its own unique advantages and limitations. But all of them are kind of pricy for a student like me. Though they are known for to design any kind of board, it doesn’t mean you should. Choosing the right tool for the layout should be decided at the very beginning. I got to chose PCB-Artist the one offered by the same vendor we have chosen ['Advance Circuits'](http://www.4pcb.com) in order to make process straight-forward and this do meet all the criteria like precision and speed. And it is free.
+
 1. **Select Components**
 1. **Layout PCB**
 1. **Produce Gerber** 
