@@ -10,7 +10,7 @@ If you are using same development board and NVM like ours:
 You may directly use our [_gerber files_](Appendix) and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
 
 ##Demonstration
-This demonstration is for the beginners; you may like to skip this part and directly i) Download PCB layout tool ii) Select components iii) Layout your PCB iv) Make gerber file to place order (or manufacture on your own from the 1:1 layout) v) Assemble it . Da Da..... The whole process should not take more than a week, and for experts this kind of PCB could be less than a day job to finish.....   
+This demonstration is for the beginners, it is assumed that you have total understanding of your system-schematic that you are building on PCB; If you are not a beginner you may like to skip this part and directly --> i) Download PCB layout tool ii) Select components iii) Layout your PCB iv) Make gerber file to place order (or manufacture on your own from the 1:1 layout) v) Assemble it . Da Da..... The whole process should not take more than a week, and for experts this kind of PCB could be less than a day job to finish.....   
 
 For beginners like me I got to go through following questions, procedures, steps and have learnt from my own mistake.  
 
@@ -38,17 +38,17 @@ For beginners like me I got to go through following questions, procedures, steps
  * Footprint
  * Minimum quantity to order and number of quantity you like to have 
 
-There are various reliable websites you can search and order your components. You may like to order in bunch for common components like pin-headers or sockets, while some specific should be ordered the amount you need. You should prepare complete [_BOM_](Appendix) at this point. In our case, for each TLC-NandFlash PCB we required
+There are various reliable websites you can search and order your components. You may like to order in bunches for common components like pin-headers or sockets, while any particular pricy one should be ordered the amount you need. You should prepare complete [_BOM_](Appendix) at this point. In our case, for each TLC-NandFlash PCB we required
 
  * One [VHDCI-68 connector](http://www.digikey.com/product-detail/en/0714300008/WM7303-ND/572157) in order to connect our FPGA development board
  * One [SATA connector](http://www.digikey.com/product-detail/en/0877030001/WM19111-ND/1499168) to connect our power measurement board
  * Two 24-0.1"pitch DIP socket strips(breakable) to plug in 48 pin DIP sockets for TLC-Nand
  * Bunches of pin headers (>50 counts) for alternate line option and debug/probing. 
 
- We also used VHDCI cable connector (male to male type, as both of our development board and PCB has male type VHDCI), And [header-jumper](http://www.amazon.com/2-54mm-Standard-Circuit-Shunts-Jumper/dp/B00HR8DGZO) for line selection.
+ We also used VHDCI cable connector (male to male type, as both of our development board and PCB has male type VHDCI), and [header-jumper](http://www.amazon.com/2-54mm-Standard-Circuit-Shunts-Jumper/dp/B00HR8DGZO) for line selection.
  
  
-1. **Layout PCB:** As you know the system you are building, and have chosen your components, now you are ready to layout the PCB. For successful PCB production and avoid trial and error reciprocity, either you should develop your system and test using breadboard, or more efficient way is to use schematic. All the renowned PCB tools offer 
+1. **Layout PCB:** As you have already known the system you are building, and have chosen your components, now you are ready to layout the PCB. For successful PCB production and avoiding trial and error reciprocity, either you should develop your system and test it using breadboard, or build and test it with schematic. All the renowned PCB tools offer schematic along with it but not testability. You may use Verilog-A/VHDL-AMS to perform any system level testing, incase you are building a complicated, zero tolerance and 1st part success; but this is another story and not followed by us, as ours is a simple straightforward case. We have tested it partly with breadboard and layout ours using PCB Artist. Here I am including   
 1. **Produce Gerber** 
 1. **Assemble**
   
