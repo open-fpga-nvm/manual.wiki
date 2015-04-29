@@ -19,6 +19,7 @@ For beginners like me I got to go through following questions, procedures, steps
 1. **PCB Manufacturer to choose:** In case you are not making your own PCB, you should decide on the PCB manufacturing company. Here I consider four main 'P's i) Precision, ii) Pace, ii) Pricing and iii)Production Delay. For example, we are using VHDCI connectors of 0.8 mm pitch, our circuit may run at 500 MHz, therefore who can serve these with minimum pricing and considerable turnaround time. As a beginner I also wanted to work with a company who can provide high level of customer support with quick response. We go with [Advance Circuits](http://www.4pcb.com), I recommend them for their unbroken assistance; and guess what, we have 1p0 success. One more thing I like to mention, if you like to get rid of shipping and handling cost, you may like to find some in town. And I would like to try to manufacture it our own, and will give you update later on if we get success.
 
 1. **Download Tools:** To chose tools you may look for 
+  
  * Required PCB laout-precision and speed compatibility 
  * LVS check-ability 
  * Footprint wizard availability 
@@ -28,26 +29,20 @@ For beginners like me I got to go through following questions, procedures, steps
  * Manageable libraries 
  * kernel compatibility, 
  * 3D view etc, and last but not the least 
- * Pricing
-
-   The most popular today's PCB layout tools are Cadence Allegro, Mentor Graphics Pads,  Altium designer, Eagle etc. While only Eagle is Mac-compitible; only Allegro is capable for design of 10GHz range. Each may have its own unique advantages and limitations. But all of them are kind of pricy for a student like me. Though they are advanced enough to design any kind of board, it doesn’t mean you should chose that for a beginner project. Choosing the right tool for the layout should be decided at the very beginning. I got to chose PCB-Artist the one offered by the same vendor we have chosen ['Advance Circuits'](http://www.4pcb.com) in order to make order placement straight-forward and this do meet all our criteria like precision and speed. And top of everything it is free.
-
+ * Pricing  
+The most popular today's PCB layout tools are Cadence Allegro, Mentor Graphics Pads,  Altium designer, Eagle etc. While only Eagle is Mac-compitible; only Allegro is capable for design of 10GHz range. Each may have its own unique advantages and limitations. But all of them are kind of pricy for a student like me. Though they are advanced enough to design any kind of board, it doesn’t mean you should chose that for a beginner project. Choosing the right tool for the layout should be decided at the very beginning. I got to chose PCB-Artist the one offered by the same vendor we have chosen ['Advance Circuits'](http://www.4pcb.com) in order to make order placement straight-forward and this do meet all our criteria like precision and speed. And top of everything it is free.
 1. **Select Components:** Before designing the PCB you have to decide on your components. Some are pretty specific you may not have much option to chose from. While same kind of components may be offered from various vendors with different footprints. Decision should have been done depending on 
 
  * Price 
  * Footprint
  * Minimum quantity to order and number of quantity you like to have 
-
-There are various reliable websites you can search and order your components. You may like to order in bunches for common components like pin-headers or sockets, while any particular pricy one should be ordered the amount you need. You should prepare complete [_BOM_](Appendix) at this point. In our case, for each TLC-NandFlash PCB we required
-
+There are various reliable websites you can search and order your components. You may like to order in bunches for common components like pin-headers or sockets, while any particular pricy one should be ordered the amount you need. You should prepare complete [_BOM_](Appendix) at this point. In our case, for each TLC-NandFlash PCB we required 
  * One [VHDCI-68 connector](http://www.digikey.com/product-detail/en/0714300008/WM7303-ND/572157) in order to connect our FPGA development board
  * One [SATA connector](http://www.digikey.com/product-detail/en/0877030001/WM19111-ND/1499168) to connect our power measurement board
  * Two 24-0.1"pitch DIP socket strips(breakable) to plug in 48 pin DIP sockets for TLC-Nand
- * Bunches of pin headers (>50 counts) for alternate line option and debug/probing. 
-
- We also used VHDCI cable connector (male to male type, as both of our development board and PCB has male type VHDCI), and [header-jumper](http://www.amazon.com/2-54mm-Standard-Circuit-Shunts-Jumper/dp/B00HR8DGZO) for line selection.
- 
- 
+ * Bunches of pin headers (>50 counts) for alternate line option and debug/probing.   
+We also used VHDCI cable connector (male to male type, as both of our development board and PCB has male type VHDCI), and [header-jumper](http://www.amazon.com/2-54mm-Standard-Circuit-Shunts-Jumper/dp/B00HR8DGZO) for line selection.
+  
 1. **Layout PCB:** As you have already known the system you are building, and have chosen your components, now you are ready to layout the PCB. For successful PCB production and avoiding trial and error reciprocity, either you should develop your system and test it using breadboard, or build and test it with schematic. All the renowned PCB tools offer schematic along with it but not testability. You may use Verilog-A/VHDL-AMS to perform any system level testing, incase you are building a complicated, zero tolerance and 1st part success; but this is another story and not followed by us, as ours is a simple straightforward case. We have tested it partly with breadboard and layout ours using PCB Artist. Here I am including   
 1. **Produce Gerber** 
 1. **Assemble**
