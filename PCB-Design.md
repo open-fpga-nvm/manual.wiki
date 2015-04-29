@@ -48,7 +48,7 @@ There are various reliable websites you can search and order your components. Yo
  We also used VHDCI cable connector (male to male type, as both of our development board and PCB has male type VHDCI), And [header-jumper](http://www.amazon.com/2-54mm-Standard-Circuit-Shunts-Jumper/dp/B00HR8DGZO) for line selection.
  
  
-1. **Layout PCB:** As you know the system you are building, and have chosen your components, now you are ready to layout the PCB. For successful PCB production and avoid trial and error reciprocity, either you should develop your system and test using breadboard, or more efficient way is to use schematic. All the  PCB tools offer 
+1. **Layout PCB:** As you know the system you are building, and have chosen your components, now you are ready to layout the PCB. For successful PCB production and avoid trial and error reciprocity, either you should develop your system and test using breadboard, or more efficient way is to use schematic. All the renowned PCB tools offer 
 1. **Produce Gerber** 
 1. **Assemble**
   
