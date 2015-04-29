@@ -4,6 +4,8 @@
 ###D
 ###E
 ###F
+* Footprints:
+
 ###G
 * Gerber Files:
 
