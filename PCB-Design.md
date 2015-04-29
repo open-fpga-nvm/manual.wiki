@@ -28,9 +28,9 @@ For beginners like me I got to go through following questions, procedures, steps
  * Manageable libraries 
  * kernel compatibility, 
  * 3D view etc, and last but not the least 
- * Pricing 
+ * Pricing
 
-Among the most popular PCB layout tools today are Cadence Allegro, Mentor Graphics Pads,  Altium designer, Eagle etc. Among them only Eagle is Mac-compitible; only Allegro is capable for designing 10GHz range. Each may have its own unique advantages and limitations. But all of them are kind of pricy for a student like me. Though they are known for to design any kind of board, it doesn’t mean you should. Choosing the right tool for the layout should be decided at the very beginning. I got to chose PCB-Artist the one offered by the same vendor we have chosen ['Advance Circuits'](http://www.4pcb.com) in order to make process straight-forward and this do meet all the criteria like precision and speed. And top of everything it is free.
+   Among the most popular PCB layout tools today are Cadence Allegro, Mentor Graphics Pads,  Altium designer, Eagle etc. Among them only Eagle is Mac-compitible; only Allegro is capable for designing 10GHz range. Each may have its own unique advantages and limitations. But all of them are kind of pricy for a student like me. Though they are known for to design any kind of board, it doesn’t mean you should. Choosing the right tool for the layout should be decided at the very beginning. I got to chose PCB-Artist the one offered by the same vendor we have chosen ['Advance Circuits'](http://www.4pcb.com) in order to make process straight-forward and this do meet all the criteria like precision and speed. And top of everything it is free.
 
 1. **Select Components:** Before designing the PCB you have to decide on your components. Some are pretty specific you may not have much option to chose from. While same kind of components may be offered from various vendors with different footprints. Decision should have been done depending on 
 
@@ -38,6 +38,16 @@ Among the most popular PCB layout tools today are Cadence Allegro, Mentor Graphi
  * Footprint
  * Minimum quantity to order and number of quantity you like to have 
 
+There are various reliable websites you can search and order your components. You may like to order in bunch for common components like pin-headers or sockets, while some specific should be ordered the amount you need. You should prepare complete [_BOM_](Appendix) at this point. In our case, for each TLC-NandFlash PCB we required
+
+ * One [VHDCI-68 connector](http://www.digikey.com/product-detail/en/0714300008/WM7303-ND/572157) in order to connect our FPGA development board
+ * One [SATA connector](http://www.digikey.com/product-detail/en/0877030001/WM19111-ND/1499168) to connect our power measurement board
+ * Two 24-0.1"pitch DIP socket strips(breakable) to plug in 48 pin DIP sockets for TLC-Nand
+ * Bunches of pin headers (>50 counts) for alternate line option and debug/probing. 
+
+ We also used VHDCI cable connector (male to male type, as both of our development board and PCB has male type VHDCI), And [header-cap](http://www.amazon.com/2-54mm-Standard-Circuit-Shunts-Jumper/dp/B00HR8DGZO) for line selection.
+ 
+ 
 1. **Layout PCB**
 1. **Produce Gerber** 
 1. **Assemble**
