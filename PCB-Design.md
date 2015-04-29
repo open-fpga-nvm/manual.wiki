@@ -30,9 +30,12 @@ For beginners like me I got to go through following questions, procedures, steps
  * 3D view etc, and last but not the least 
  * Pricing 
 
-Among the most popular PCB layout tools today are Cadence Allegro, Mentor Graphics Pads,  Altium designer, Eagle etc. Among them only Eagle is Mac-compitible; only Allegro is capable for designing 10GHz range. Each may have its own unique advantages and limitations. But all of them are kind of pricy for a student like me. Though they are known for to design any kind of board, it doesn’t mean you should. Choosing the right tool for the layout should be decided at the very beginning. I got to chose PCB-Artist the one offered by the same vendor we have chosen ['Advance Circuits'](http://www.4pcb.com) in order to make process straight-forward and this do meet all the criteria like precision and speed. And it is free.
+Among the most popular PCB layout tools today are Cadence Allegro, Mentor Graphics Pads,  Altium designer, Eagle etc. Among them only Eagle is Mac-compitible; only Allegro is capable for designing 10GHz range. Each may have its own unique advantages and limitations. But all of them are kind of pricy for a student like me. Though they are known for to design any kind of board, it doesn’t mean you should. Choosing the right tool for the layout should be decided at the very beginning. I got to chose PCB-Artist the one offered by the same vendor we have chosen ['Advance Circuits'](http://www.4pcb.com) in order to make process straight-forward and this do meet all the criteria like precision and speed. And top of everything it is free.
 
-1. **Select Components**
+1. **Select Components:** Before designing the PCB you have to decide on your components. Some are pretty specific you may not have much option to chose from. While same kind of components may be offered from various vendors with different footprints. Decision should have been done depending on 
+Price 
+Footprint
+Minimum quantity to order and number of quantity you required 
 1. **Layout PCB**
 1. **Produce Gerber** 
 1. **Assemble**
