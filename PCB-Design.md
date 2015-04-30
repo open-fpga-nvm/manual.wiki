@@ -10,7 +10,7 @@ If you are using same development board and NVM like ours:
 You may directly use our [_gerber files_](Appendix) and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
 
 ##Demonstration
-This demonstration is for the beginners, it is assumed that you have total understanding of your system-schematic that you are building on PCB; If you are not a beginner you may like to skip this part and directly --> i) Download PCB layout tool ii) Select components iii) Layout your PCB iv) Make gerber file to place order (or manufacture on your own from the 1:1 layout) v) Assemble it . Da Da..... The whole process should not take more than a week, and for experts this kind of PCB could be less than a day job to finish.....   
+This demonstration is for the beginners, it is assumed that you have total understanding of your system-schematic that you are building on PCB; If you are not a beginner you may like to skip this part and directly --> i) Download PCB layout tool ii) Select components iii) Produce PCB and iv) Assemble it . Da Da..... The whole process should not take more than a week, and for experts this kind of PCB could be less than a day job to finish.....   
 
 For beginners like me I got to go through following questions, procedures, steps and have learnt from my own mistake.  
 
@@ -32,7 +32,6 @@ For beginners like me I got to go through following questions, procedures, steps
  * Pricing  
 The most popular today's PCB layout tools are Cadence Allegro, Mentor Graphics Pads,  Altium designer, Eagle etc. While only Eagle is Mac-compitible; only Allegro is capable for design of 10GHz range. Each may have its own unique advantages and limitations. But all of them are kind of pricy for a student like me. Though they are advanced enough to design any kind of board, it doesn’t mean you should chose that for a beginner project. Choosing the right tool for the layout should be decided at the very beginning. I got to chose PCB-Artist the one offered by the same vendor we have chosen ['Advance Circuits'](http://www.4pcb.com) in order to make order placement straight-forward and this do meet all our criteria like precision and speed. And top of everything it is free.
 1. **Select Components:** Before designing the PCB you have to decide on your components. Some are pretty specific you may not have much option to chose from. While same kind of components may be offered from various vendors with different footprints. Decision should have been done depending on 
-
  * Price 
  * Footprint
  * Minimum quantity to order and number of quantity you like to have 
@@ -43,8 +42,12 @@ There are various reliable websites you can search and order your components. Yo
  * Bunches of pin headers (>50 counts) for alternate line option and debug/probing.   
 We also used VHDCI cable connector (male to male type, as both of our development board and PCB has male type VHDCI), and [header-jumper](http://www.amazon.com/2-54mm-Standard-Circuit-Shunts-Jumper/dp/B00HR8DGZO) for line selection.
   
-1. **Layout PCB:** As you have already known the system you are building, and have chosen your components, now you are ready to layout the PCB. For successful PCB production and avoiding trial and error reciprocity, either you should develop your system and test it using breadboard, or build and test it with schematic. All the renowned PCB tools offer schematic along with it but not testability. You may use Verilog-A/VHDL-AMS to perform any system level testing, incase you are building a complicated, zero tolerance and 1st part success; but this is another story and not followed by us, as ours is a simple straightforward case. We have tested it partly with breadboard and layout ours using PCB Artist. Here I am including   
-1. **Produce Gerber** 
+1. **Produce PCB:** As you have already known the system you are building, and have chosen your components, now you are ready to layout the PCB. For successful PCB production and avoiding trial and error reciprocity, either you should develop your system and test it using breadboard, or build and test it with schematic. All the renowned PCB tools offer schematic along with it but not testability. You may use Verilog-A/VHDL-AMS to perform any system level testing, incase you are building a complicated, zero tolerance and 1st part success; but that is an another story and not followed by us, as ours is a simple straightforward case. We have tested it partly with breadboard and layout ours using PCB Artist. Here I am including the steps I have followed which is very typical, for advanced designer you may directly layout your PCB without component and schematic:
+ * Know your tools: You should be familiar with the structure, location, hot keys etc.   
+ * [Create Component:](http://www.4pcb.com/downloads/pcbartist/PCBArtistLibraryTutorial.pdf)
+ * Build Board Schematic 
+ * Layout PCB  
+ * LVS, DRC, Gerber  
 1. **Assemble**
   
 ## Tools and Tutorials
@@ -52,27 +55,27 @@ We also used VHDCI cable connector (male to male type, as both of our developmen
 1. [Helpful PCB tutorial](http://server.ibfriedrich.com/wiki/ibfwikien/images/d/da/PCB_Layout_Tutorial_e.pdf)
 1. Component search: [Digikey](http://www.digikey.com/), [Amazon](http://www.amazon.com/), [Micron-distributors](http://www.micron.com/support/how-to-buy/authorized-distributors), [Everspin-distributors](http://www.everspin.com/sales#tab_dis-na)
 1. Calculators
-    * [Trace Width](http://www.4pcb.com/trace-width-calculator.html)
-    * [Unit Converters](http://www.4pcb.com/metric-converter.html)
-    * [Other](http://daycounter.com/Calculators/)
+ * [Trace Width](http://www.4pcb.com/trace-width-calculator.html)
+ * [Unit Converters](http://www.4pcb.com/metric-converter.html)
+ * [Other](http://daycounter.com/Calculators/)
 
 ## Daughter Board Design
 1. Daughter Board Component Layout
-    * MRAM-DIP-Socket
-    * TLC-Nand-DIP-Socket
-    * PCM-DIP-Socket
-    * VHDCI Connectors
-    * SATA Connectors
+ * MRAM-DIP-Socket
+ * TLC-Nand-DIP-Socket
+ * PCM-DIP-Socket
+ * VHDCI Connectors
+ * SATA Connectors
 1. Gerber Files
-    * MRAM
-    * TLC-Nand
-    * PCM
+  * MRAM
+  * TLC-Nand
+  * PCM
 
 ## Pin Connection
 1. Memory I/O
-    * MRAM
-    * TLC-Nand
-    * PCM
+  * MRAM
+  * TLC-Nand
+  * PCM
 1. VHDCI Expansion in Nexys3 for Spartan-6
 
 ### Memory : Spartan6 connection
