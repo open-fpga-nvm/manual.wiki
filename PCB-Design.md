@@ -20,6 +20,7 @@ Well, our purpose is simply to connect the NVM to the controller, simple breadbo
 ###PCB Manufacturer to choose
 In case you are not making your own PCB, you should decide on the PCB manufacturing company. Here I consider four main 'P's i) Precision, ii) Pace, ii) Pricing and iii)Production Delay. For example, we are using VHDCI connectors of 0.8 mm pitch, our circuit may run at 500 MHz, therefore who can serve these with minimum pricing and considerable turnaround time. As a beginner I also wanted to work with a company who can provide high level of customer support with quick response. We go with [Advance Circuits](http://www.4pcb.com), I recommend them for their unbroken assistance; and guess what, we have 1p0 success. One more thing I like to mention, if you like to get rid of shipping and handling cost, you may like to find some in town. And I would like to try to manufacture it our own, and will give you update later on if we get success.
 
+
 ###Download PCB Tools
 For chosing PCB tools you may look for 
   
@@ -35,8 +36,10 @@ For chosing PCB tools you may look for
  * Pricing  
 
 The most popular today's PCB layout tools are Cadence Allegro, Mentor Graphics Pads,  Altium designer, Eagle etc. While only Eagle is Mac-compitible; only Allegro is guarantied for design of 10GHz range. Each may have its own unique advantages and limitations. But all of them are kind of pricy for a student like me. Though they are advanced enough to design any kind of board, it doesn’t mean you should chose that for a beginner project. Choosing the right tool for the layout should be decided at the very beginning. I got to chose PCB-Artist the one offered by the same vendor we have chosen ['Advance Circuits'](http://www.4pcb.com) in order to make order placement straight-forward and this do meet all our criteria like precision and speed. And top of everything it is free.
+
+
 ###Select Components
-Before designing the PCB you have to decide on your components. Some are pretty specific you may not have much option to chose from. While same kind of components may be offered from various vendors with different footprints. Decision should have been done depending on 
+Before designing the PCB you have to decide on your components. Some are pretty specific you may not have much option to chose from. While same kind of components may be offered from various vendors with different [footprints](Appendix). Decision should have been done depending on 
  * Price 
  * Footprint
  * Minimum quantity to order and number of quantity you like to have
