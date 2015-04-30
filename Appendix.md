@@ -7,7 +7,7 @@
 * Footprints:
 
 ###G
-* Gerber Files:
+* [Gerber Files](http://en.wikipedia.org/wiki/Gerber_format)
 
 ##H
 ###I
@@ -20,7 +20,7 @@
 ###N
 ###O
 ##P
-* PCB
+* [PCB](http://en.wikipedia.org/wiki/Printed_circuit_board)
 
 ###Q
 ###R
