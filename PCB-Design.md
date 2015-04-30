@@ -10,7 +10,7 @@ If you are using same development board and NVM like ours:
 You may directly use our [_gerber files_](Appendix) and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
 
 #Demonstration
-This demonstration is for the beginners, it is assumed that you have total understanding of your system-schematic that you are building on PCB; If you are not a beginner you may like to skip this part and directly --> i) Download PCB layout tool ii) Select components iii) Produce PCB and iv) Assemble it . Da Da..... The whole process should not take more than a week, and for experts this kind of PCB could be less than a day job to finish.....   
+This demonstration is for the beginners, and also it is assumed that you have total understanding of your system-schematic that you are building on PCB; If you are not a beginner you may like to skip this part and directly --> i) Download PCB layout tool ii) Select components iii) Produce PCB and iv) Assemble it . Da Da..... The whole process should not take more than a week, and for experts this kind of PCB could be less than a day job to finish.....   
 
 For beginners like me I got to go through following questions, procedures, steps and have learnt from my own mistake.  
 
@@ -20,7 +20,7 @@ Well, our purpose is simply to connect the NVM to the controller, simple breadbo
 ###PCB Manufacturer to choose
 In case you are not making your own PCB, you should decide on the PCB manufacturing company. Here I consider four main 'P's i) Precision, ii) Pace, ii) Pricing and iii)Production Delay. For example, we are using VHDCI connectors of 0.8 mm pitch, our circuit may run at 500 MHz, therefore who can serve these with minimum pricing and considerable turnaround time. As a beginner I also wanted to work with a company who can provide high level of customer support with quick response. We go with [Advance Circuits](http://www.4pcb.com), I recommend them for their unbroken assistance; and guess what, we have 1p0 success. One more thing I like to mention, if you like to get rid of shipping and handling cost, you may like to find some in town. And I would like to try to manufacture it our own, and will give you update later on if we get success.
 
-###Download Tools
+###Download PCB Tools
 For chosing PCB tools you may look for 
   
  * Required PCB laout-precision and speed compatibility 
@@ -41,7 +41,9 @@ Before designing the PCB you have to decide on your components. Some are pretty 
  * Footprint
  * Minimum quantity to order and number of quantity you like to have
  
-There are various reliable websites you can search and order your components. You may like to order in bunches for common components like pin-headers or sockets, while any particular pricy one should be ordered the amount you need. You should prepare complete [_BOM_](Appendix) at this point. In our case, for each TLC-NandFlash PCB we required 
+There are various reliable websites you can search and order your components, like [Digikey](http://www.digikey.com/), [Amazon](http://www.amazon.com/). You may like to order in bunches for common components like pin-headers or sockets, while any particular pricy one should be ordered the amount you need. Sometimes to get specific research components, could be challenging, as they may not be in production or distributor would only agree to supply in gigantic amount. We get little dilemma to find out Micron TLC-NandFlash for small-quantity of 20pcs; whereas distributor don't agree to sell or send even samples, if it is less than 2000 pcs. I like to thank [America II Electronics](http://www.americaii.com) to help us for solving this issue by supplying 20 pcs of TLC-NandFlash. You should prepare complete [_BOM_](Appendix) at this point. 
+
+In our case, for each TLC-NandFlash PCB we required 
  * One [VHDCI-68 connector](http://www.digikey.com/product-detail/en/0714300008/WM7303-ND/572157) in order to connect our FPGA development board
  * One [SATA connector](http://www.digikey.com/product-detail/en/0877030001/WM19111-ND/1499168) to connect our power measurement board
  * Two 24-0.1"pitch DIP socket strips(breakable) to plug in 48 pin DIP sockets for TLC-Nand
@@ -50,26 +52,27 @@ We also used VHDCI cable connector (male to male type, as both of our developmen
   
 ###Produce PCB
 As you have already known the system you are building, and have chosen your components, now you are ready to layout the PCB. For successful PCB production and avoiding trial and error reciprocity, either you should develop your system and test it using breadboard, or build and test it with schematic. All the renowned PCB tools offer schematic along with it but not testability. You may use Verilog-A/VHDL-AMS to perform any system level testing, incase you are building a complicated, zero tolerance and 1st part success; but that is an another story and not followed by us, as ours is a simple straightforward case. We have tested it partly with breadboard and layout ours using PCB Artist. Here I am including the steps I have followed which is very typical, for advanced designer you may directly layout your PCB without component and schematic:
- * Know your tools: You should be familiar with the structure, location, hot keys etc.   
- * [Create Component:](http://www.4pcb.com/downloads/pcbartist/PCBArtistLibraryTutorial.pdf)
- * Build Board Schematic 
- * Layout PCB  
- * LVS, DRC, Gerber  
+1. Know your tools: You should be familiar with the structure, location, hot keys etc.   
+1. [Create Component:](http://www.4pcb.com/downloads/pcbartist/PCBArtistLibraryTutorial.pdf) There are thousands of components available and ready to use from millions/billions of components in the market. Don't spend any time to look for available library to your tool. Rather build your own, that will take much more shorter time than you could imagine; once you are familiar with the tools and PCB-basic, it won't take more than 10-20 mins with a regular footprint one. But some tricky one like VHDCI-68 could take longer time. As a first time PCB designer, and I got to draw it before seeing it physically, I needed more than 2days to complete it. Whatever the time it may take, you have to have 100% accurate footprint period. For creating component here what I will recommend:
+ * Take a look at the physical Component, this 3D understanding will really help you 
+1. Build Board Schematic 
+1. Layout PCB  
+1. LVS, DRC, Gerber  
 
 ###Assemble
 
 
   
-## Tools and Tutorials
+# Tools and Tutorials
 1. [Install PCB Artist](http://www.4pcb.com/free-pcb-layout-software/?gclid=COGniuG9j8UCFQopaQodQUgAnw)
 1. [Helpful PCB tutorial](http://server.ibfriedrich.com/wiki/ibfwikien/images/d/da/PCB_Layout_Tutorial_e.pdf)
-1. Component search: [Digikey](http://www.digikey.com/), [Amazon](http://www.amazon.com/), [Micron-distributors](http://www.micron.com/support/how-to-buy/authorized-distributors), [Everspin-distributors](http://www.everspin.com/sales#tab_dis-na)
+1. Component search: [America II Electronics](http://www.americaii.com), [Digikey](http://www.digikey.com/), [Amazon](http://www.amazon.com/), [Micron-distributors](http://www.micron.com/support/how-to-buy/authorized-distributors), [Everspin-distributors](http://www.everspin.com/sales#tab_dis-na)
 1. Calculators
  * [Trace Width](http://www.4pcb.com/trace-width-calculator.html)
  * [Unit Converters](http://www.4pcb.com/metric-converter.html)
  * [Other](http://daycounter.com/Calculators/)
 
-## Daughter Board Design
+# Daughter Board Design 
 1. Daughter Board Component Layout
  * MRAM-DIP-Socket
  * TLC-Nand-DIP-Socket
