@@ -99,26 +99,26 @@ As you have already known the system you are building, and have chosen your comp
 * PCM
   
 #Links to Helpful Tools and Tutorials
-*PCB Tools
+* PCB Tools
   + [Install PCB Artist](http://www.4pcb.com/free-pcb-layout-software/?gclid=COGniuG9j8UCFQopaQodQUgAnw)
   + [Link to Eagle]()
   + [Link to Allegro]()
 
-*Helpful Tutorials for PCB
+* Helpful Tutorials for PCB
   + [David's](http://en.wikipedia.org/wiki/David_L._Jones)--> [PCB tutorial](http://server.ibfriedrich.com/wiki/ibfwikien/images/d/da/PCB_Layout_Tutorial_e.pdf)
   + [Component Creation With PCB Artist]()
   + [Schematic for PCB]()
   + [PCB Layout]()
   + [Placing order]()
 
-*Component Search web
+* Component Search web
   + [America II Electronics](http://www.americaii.com) 
   + [Digikey](http://www.digikey.com/) 
   + [Amazon](http://www.amazon.com/) 
   + [Micron-distributors](http://www.micron.com/support/how-to-buy/authorized-distributors) 
   + [Everspin-distributors](http://www.everspin.com/sales#tab_dis-na)
  
-*Calculators for PCB design
+* Calculators for PCB design
   + [Trace Width](http://www.4pcb.com/trace-width-calculator.html)
   + [Unit Converters](http://www.4pcb.com/metric-converter.html)
   + [Other](http://daycounter.com/Calculators/)
