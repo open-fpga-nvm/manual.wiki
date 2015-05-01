@@ -10,7 +10,7 @@ If you are using same development board and NVM like ours:
 You may directly use our [_gerber files_](Appendix) and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
 
 #Steps and Procedures
-This demonstration is for the beginners, and also it is assumed that you have total understanding of your system-schematic that you are building on PCB; If you are not a beginner you may like to skip this part and directly --> i) Download PCB layout tool ii) Select components iii) Produce PCB and iv) Assemble it . Da Da..... The whole process should not take more than a week, and for experts this kind of PCB could be less than a day job to finish.....  
+This demonstration is for the beginners, and also it is assumed that you have total understanding of your system-schematic that you are building on PCB; If you are not a beginner you may like to skip this part and directly --> i) Download PCB layout tool ii) Select components iii) Produce PCB and iv) Assemble it. The whole process should not take more than a week, and for experts this kind of PCB could be less than a day job to finish.....  
  
 
 For beginners like me I got to go through following questions, procedures, steps and have learnt from my own mistake.  
@@ -19,16 +19,16 @@ For beginners like me I got to go through following questions, procedures, steps
 Well, our purpose is simply to connect the NVM to the controller, simple breadboard could serve the purpose. And you may use breadboard or universal board, but it will make the connections, debug process complex and harden more with number of I/O's and density of the pin. For example, think about you are connecting 8 MR2A16A MRAMs, which means 8x40=320 I/O's. In our case, we are using VHDCI and SATA connectors which is almost impossible to connect in regular breadboard, whereas PCB has made our life simpler and easier. 
  
 ###PCB Manufacturer to choose
-In case you are not making your own PCB, you should decide on the PCB manufacturing company. Here I consider four main 'P's i) Precision, ii) Pace, ii) Pricing and iii)Production Delay. For example, we are using VHDCI connectors of 0.8 mm pitch, our circuit may run at 500 MHz, therefore who can serve these with minimum pricing and considerable turnaround time. As a beginner I also wanted to work with a company who can provide high level of customer support with quick response. We go with [Advance Circuits](http://www.4pcb.com), I recommend them for their unbroken assistance; and guess what, we have 1p0 success. One more thing I like to mention, if you like to get rid of shipping and handling cost, you may like to find some in town. And I would like to try to manufacture it our own, and will give you update later on if we get success.
+In case you are not making your own PCB, you should decide on the PCB manufacturing company. Here I consider four main 'P's i) Precision, ii) Pace, ii) Pricing and iii)Production Delay. For example, we are using VHDCI connectors of 0.8 mm pitch, our circuit may run at 500 MHz, therefore who can serve these with minimum pricing and considerable turnaround time. As a beginner I also wanted to work with a company who can provide high level of customer support with quick response. We go with [Advance Circuits](http://www.4pcb.com), I recommend them for their unbroken assistance; and guess what, we have 1p0 success. One more thing I like to mention, if you like to get rid of shipping and handling cost, you may like to find some company in town. And I would like to try to manufacture it our own, and will give you update later on if we get success.
 
 
 ###Choose the right PCB Tools
 For chosing PCB tools you may look for 
   
  * Required PCB laout-precision and speed compatibility 
- * LVS check-ability 
+ * Easy LVS and DRC debug and fixing ability 
  * Footprint wizard availability 
- * Auto-routing 
+ * Efficient Auto-routing and Autoplacement  
  * Easy to remember hotkeys 
  * Smooth learning curve
  * Manageable libraries 
@@ -40,7 +40,7 @@ The most popular today's PCB layout tools are Cadence Allegro, Mentor Graphics P
 
 
 ###Select Components
-Before designing the PCB you have to decide on your components. Some are pretty specific you may not have much option to chose from. While same kind of components may be offered from various vendors with different footprint. Decision should have been done depending on 
+Before designing the PCB you have to decide on your components, because that's the particular footprint You will be drawing. Some are pretty specific you may not have much option to chose from. While same kind of components may be offered from various vendors with different footprint. Decision should have been done depending on 
  * Price
  * [Footprint](Appendix)
  * Minimum quantity to order and number of quantity you like to have
@@ -65,36 +65,14 @@ As you have already known the system you are building, and have chosen your comp
  * To make hole, I used through-hole pads with hole size greater than pad size, which will show warning while [_DRC_](Appendix)-checking but save money and time for assemble.
  * When you reach to the critical dimensional range of your manufacture, for assuring higher possibility of success you may need to take special modification which may result in conflicting [_DRC_](Appendix). 
  
-1. [Build Board Schematic](http://www.4pcb.com/pcb-software-tips-tools.html): If you are a pro, you may like to avoid creating schematic for a trivial case and can directly layout PCB. I highly recommend to create Schematic, review once more your system, go through specification of each part you are using, know about any development board you are connecting, know about your power supply, consider rating of each pin of every component etc, consider the speed that each pin may get or provide; you should also know if you have any [static-sensitive](Appendix) pin in your electronic component, calculate values for any passive elements like capacitor/resistor/inductor if you may required. For e.g. for our TLC-NandFlash we need pull up resistors for ready/busy pin. I have simply chosen its value of 2.2 K-ohm, from Resistor-Current curve provided in the product specification, so that current to that node would remain less than 2mA and assuming Cout<10pF which means RC-time constant is faster than 22ns. I found the next link good enough for having detail conception of [Pull-Up-Resistor Calculation](http://www.edn.com/design/analog/4371297/Design-calculations-for-robust-I2C-communications).  
-1. [Layout PCB](http://www.4pcb.com/pcb-software-tips-tools.html): So this is the main thing for what we are talking all these. Procedures and steps are mentioned well enough in [advanced circuit's web](http://www.4pcb.com/pcb-software-tips-tools.html). Here I will mention the art of this:
+1. [PCB Schematic](http://www.4pcb.com/pcb-software-tips-tools.html): If you are a pro, you may like to avoid creating schematic for a trivial case and can directly layout PCB. I highly recommend to create Schematic, review once more your system, go through specification of each part you are using, know about any development board you are connecting, know about your power supply, consider rating of each pin of every component etc, consider the speed that each pin may get or provide; you should also know if you have any [static-sensitive](Appendix) pin in your electronic component, calculate values for any passive elements like capacitor/resistor/inductor if you may required. For e.g. for our TLC-NandFlash we need pull up resistors for ready/busy pin. I have simply chosen its value of 2.2 K-ohm, from Resistor-Current curve provided in the product specification, so that current to that node would remain less than 2mA and assuming Cout<10pF which means RC-time constant is faster than 22ns. I found the next link good enough for having detail conception of [Pull-Up-Resistor Calculation](http://www.edn.com/design/analog/4371297/Design-calculations-for-robust-I2C-communications).  
+1. [PCB Layout](http://www.4pcb.com/pcb-software-tips-tools.html): So this is the main thing for what we are talking all these. Procedures and steps are mentioned well enough in [advanced circuit's web](http://www.4pcb.com/pcb-software-tips-tools.html). Here I will mention the art of this:
  * build it for minimum cost with optimum requirements 
  * The art of this is to build it for minimum area. Therefore 
  * For dense-routing  
 1. [Placing Order](http://www.4pcb.com/media/basic-design-requirement-order-process.pdf): After you are done with your layout, when place the order by 'order now' button at menu-bar, it will automatically check DRC, LVS and produce gerber.  Always remember LVS, DRC are formal procedure for creating gerber, and definitely help you for debug and make success, but they are not any substitute of your intellectual visualization or depth in knowledge about your circuit.  
 
 ###Assemble
-
-
-  
-# Links Helpful Tools and Tutorials
-
-*PCB Tools
-1. [Install PCB Artist](http://www.4pcb.com/free-pcb-layout-software/?gclid=COGniuG9j8UCFQopaQodQUgAnw)
-
-*PCB helpful Tutorials
-1. [Helpful PCB tutorial](http://server.ibfriedrich.com/wiki/ibfwikien/images/d/da/PCB_Layout_Tutorial_e.pdf)
-
-*Component Search web
-  + [America II Electronics](http://www.americaii.com) 
-  + [Digikey](http://www.digikey.com/) 
-  + [Amazon](http://www.amazon.com/) 
-  + [Micron-distributors](http://www.micron.com/support/how-to-buy/authorized-distributors) 
-  + [Everspin-distributors](http://www.everspin.com/sales#tab_dis-na)
- 
-*Calculators for PCB design
- * [Trace Width](http://www.4pcb.com/trace-width-calculator.html)
- * [Unit Converters](http://www.4pcb.com/metric-converter.html)
- * [Other](http://daycounter.com/Calculators/)
 
 ## Daughter Board Design 
 1. Daughter Board Component Layout
@@ -119,3 +97,28 @@ As you have already known the system you are building, and have chosen your comp
 * MRAM
 * TLC-Nand
 * PCM
+  
+#Links to Helpful Tools and Tutorials
+*PCB Tools
+  + [Install PCB Artist](http://www.4pcb.com/free-pcb-layout-software/?gclid=COGniuG9j8UCFQopaQodQUgAnw)
+  + [Link to Eagle]()
+  + [Link to Allegro]()
+
+*Helpful Tutorials for PCB
+  + [David's](http://en.wikipedia.org/wiki/David_L._Jones)--> [PCB tutorial](http://server.ibfriedrich.com/wiki/ibfwikien/images/d/da/PCB_Layout_Tutorial_e.pdf)
+  + [Component Creation With PCB Artist]()
+  + [Schematic for PCB]()
+  + [PCB Layout]()
+  + [Placing order]()
+
+*Component Search web
+  + [America II Electronics](http://www.americaii.com) 
+  + [Digikey](http://www.digikey.com/) 
+  + [Amazon](http://www.amazon.com/) 
+  + [Micron-distributors](http://www.micron.com/support/how-to-buy/authorized-distributors) 
+  + [Everspin-distributors](http://www.everspin.com/sales#tab_dis-na)
+ 
+*Calculators for PCB design
+  + [Trace Width](http://www.4pcb.com/trace-width-calculator.html)
+  + [Unit Converters](http://www.4pcb.com/metric-converter.html)
+  + [Other](http://daycounter.com/Calculators/)
