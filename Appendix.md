@@ -7,7 +7,7 @@ _This Appendix is attributed for this **Open FPGA Non Volatile Memory** related 
 * [Endurance]() 
 
 ###F
-* Footprints()
+* [Footprints]()
 
 ###G
 * [Gerber Files](http://en.wikipedia.org/wiki/Gerber_format)
