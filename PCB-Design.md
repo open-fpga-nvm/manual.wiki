@@ -22,7 +22,7 @@ Well, our purpose is simply to connect the NVM to the controller, simple breadbo
 In case you are not making your own PCB, you should decide on the PCB manufacturing company. Here I consider four main 'P's i) Precision, ii) Pace, ii) Pricing and iii)Production Delay. For example, we are using VHDCI connectors of 0.8 mm pitch, our circuit may run at 500 MHz, therefore who can serve these with minimum pricing and considerable turnaround time. As a beginner I also wanted to work with a company who can provide high level of customer support with quick response. We go with [Advance Circuits](http://www.4pcb.com), I recommend them for their unbroken assistance; and guess what, we have 1p0 success. One more thing I like to mention, if you like to get rid of shipping and handling cost, you may like to find some in town. And I would like to try to manufacture it our own, and will give you update later on if we get success.
 
 
-###Download PCB Tools
+###Choose the right PCB Tools
 For chosing PCB tools you may look for 
   
  * Required PCB laout-precision and speed compatibility 
@@ -40,9 +40,9 @@ The most popular today's PCB layout tools are Cadence Allegro, Mentor Graphics P
 
 
 ###Select Components
-Before designing the PCB you have to decide on your components. Some are pretty specific you may not have much option to chose from. While same kind of components may be offered from various vendors with different [_footprints_](Appendix). Decision should have been done depending on 
- * Price 
- * Footprint
+Before designing the PCB you have to decide on your components. Some are pretty specific you may not have much option to chose from. While same kind of components may be offered from various vendors with different footprint. Decision should have been done depending on 
+ * Price
+ * [Footprint](Appendix)
  * Minimum quantity to order and number of quantity you like to have
  
 There are various reliable websites you can search and order your components, like [Digikey](http://www.digikey.com/), [Amazon](http://www.amazon.com/). You may like to order in bunches for common components like pin-headers or sockets, while any particular pricy one should be ordered the amount you need. Sometimes to get specific research components, could be challenging, as they may not be in production or distributor would only agree to supply in gigantic amount. We get little dilemma to find out Micron TLC-NandFlash for small-quantity of 20pcs; whereas distributor don't agree to sell or send even samples, if it is less than 2000 pcs. I like to thank [America II Electronics](http://www.americaii.com) to help us for solving this issue by supplying 20 pcs of TLC-NandFlash. You should prepare complete [_BOM_](Appendix) at this point. 
@@ -76,16 +76,27 @@ As you have already known the system you are building, and have chosen your comp
 
 
   
-# Tools and Tutorials
+# Links Helpful Tools and Tutorials
+
+*PCB Tools
 1. [Install PCB Artist](http://www.4pcb.com/free-pcb-layout-software/?gclid=COGniuG9j8UCFQopaQodQUgAnw)
+
+*PCB helpful Tutorials
 1. [Helpful PCB tutorial](http://server.ibfriedrich.com/wiki/ibfwikien/images/d/da/PCB_Layout_Tutorial_e.pdf)
-1. Component search: [America II Electronics](http://www.americaii.com), [Digikey](http://www.digikey.com/), [Amazon](http://www.amazon.com/), [Micron-distributors](http://www.micron.com/support/how-to-buy/authorized-distributors), [Everspin-distributors](http://www.everspin.com/sales#tab_dis-na)
-1. Calculators
+
+*Component Search web
+  + [America II Electronics](http://www.americaii.com) 
+  + [Digikey](http://www.digikey.com/) 
+  + [Amazon](http://www.amazon.com/) 
+  + [Micron-distributors](http://www.micron.com/support/how-to-buy/authorized-distributors) 
+  + [Everspin-distributors](http://www.everspin.com/sales#tab_dis-na)
+ 
+*Calculators for PCB design
  * [Trace Width](http://www.4pcb.com/trace-width-calculator.html)
  * [Unit Converters](http://www.4pcb.com/metric-converter.html)
  * [Other](http://daycounter.com/Calculators/)
 
-# Daughter Board Design 
+## Daughter Board Design 
 1. Daughter Board Component Layout
  * MRAM-DIP-Socket
  * TLC-Nand-DIP-Socket
