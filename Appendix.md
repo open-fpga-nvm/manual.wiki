@@ -1,10 +1,13 @@
+_This Appendix is attributed for this **Open FPGA Non Volatile Memory** related terms only_
 ###A
 ###B
 ###C
 ###D
 ###E
+* [Endurance]() 
+
 ###F
-* Footprints:
+* Footprints()
 
 ###G
 * [Gerber Files](http://en.wikipedia.org/wiki/Gerber_format)
@@ -14,16 +17,21 @@
 ###J
 ###K
 ###L
-* LVS:
+* [LVS]()
+* [Latency]()
 
 ###M
 ###N
+* [Non-Volatility]
 ###O
 ##P
 * [PCB](http://en.wikipedia.org/wiki/Printed_circuit_board)
+* [Power Consumption]()
 
 ###Q
 ###R
+* [Retention time]()
+
 ###S
 ###T
 ###U
