@@ -5,7 +5,7 @@ This short guidance will direct you from selecting the right vendor for PCB to a
 
 If you are using same development board and NVM like ours:
 * Nexys-3 FPGA development board to build the memory controller and its VHDCI expansion for connection to NVM  
-* [MRAM-MR2A16A](www.everspin.com/getdatasheet/MR2A16A), TLC-NandFlash-MT29F64G08EBAA as for NVM
+* [MRAM-MR2A16A](http://www.everspin.com/family/mr2a16a), TLC-NandFlash-MT29F64G08EBAA as for NVM
  
 You may directly use our [_gerber files_](Appendix) and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
 
