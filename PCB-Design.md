@@ -1,7 +1,7 @@
 #NVM Daughter Board
-Custom Printed Circuit Daughter Board for proper connection with memory controller!
+_Custom Printed Circuit Daughter Board for proper connection with memory controller!_
 
-This short guidance will direct you from selecting to assembling your own PCB. In our case the purpose of our PCB is to connect NVM  to memory controller development board. 
+This short guidance will direct you from selecting the right vendor for PCB to assembling it. In this case, the purpose of our PCB is to connect NVM  to memory controller development board. 
 
 If you are using same development board and NVM like ours:
 * Nexys-3 FPGA development board to build the memory controller and its VHDCI expansion for connection to NVM  
@@ -9,8 +9,9 @@ If you are using same development board and NVM like ours:
  
 You may directly use our [_gerber files_](Appendix) and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
 
-#Demonstration
-This demonstration is for the beginners, and also it is assumed that you have total understanding of your system-schematic that you are building on PCB; If you are not a beginner you may like to skip this part and directly --> i) Download PCB layout tool ii) Select components iii) Produce PCB and iv) Assemble it . Da Da..... The whole process should not take more than a week, and for experts this kind of PCB could be less than a day job to finish.....   
+#Steps and Procedures
+This demonstration is for the beginners, and also it is assumed that you have total understanding of your system-schematic that you are building on PCB; If you are not a beginner you may like to skip this part and directly --> i) Download PCB layout tool ii) Select components iii) Produce PCB and iv) Assemble it . Da Da..... The whole process should not take more than a week, and for experts this kind of PCB could be less than a day job to finish.....  
+ 
 
 For beginners like me I got to go through following questions, procedures, steps and have learnt from my own mistake.  
 
