@@ -1,7 +1,7 @@
 # Hardware Set up
-The whole scheme has been evolved the apparatus of:
+The whole scheme has been evolved with the apparatus of:
 
-1. FPGA Development Boards: Nexys-3 
+1. FPGA Development Boards
 1. Daughter Board
 1. PC, Accessories and connectors
 	
