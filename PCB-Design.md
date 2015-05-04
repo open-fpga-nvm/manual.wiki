@@ -7,7 +7,7 @@ If you are using same development board and NVM like ours:
 * Nexys-3 FPGA development board to build the memory controller and its VHDCI expansion for connection to NVM  
 * [MRAM-MR2A16A](http://www.everspin.com/family/mr2a16a), TLC-NandFlash-MT29F64G08EBAA as for NVM
  
-You may directly use our [_gerber files_](Appendix) and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
+You may directly use our [gerber files](https://github.com/lubmn/PCB/blob/master/NANDtlc_daughter_board_op1.fab) and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
 
 #Steps and Procedures
 This demonstration is for the beginners, and also it is assumed that you have total understanding of your system-schematic that you are building on PCB; If you are not a beginner you may like to skip this part and directly --> i) Download PCB layout tool ii) Select components iii) Produce PCB and iv) Assemble it. The whole process should not take more than a week, and for experts this kind of PCB could be less than a day job to finish.....  
@@ -79,8 +79,8 @@ There are thousands of components available and ready to use from millions/billi
 
 ###Assemble
 
-## Daughter Board Design 
-1. Daughter Board Component Layout
+## CAMELAB NVM PCB Files
+1. Component Footprints
  * MRAM-DIP-Socket
  * TLC-Nand-DIP-Socket
  * PCM-DIP-Socket
