@@ -76,14 +76,16 @@ As you have already known the system you are building, and have chosen your comp
  
 1. [PCB Layout](http://www.4pcb.com/pcb-software-tips-tools.html): So this is the main thing for what we are talking all these. Procedures and steps are mentioned well enough in [advanced circuit's web](http://www.4pcb.com/pcb-software-tips-tools.html). Here I will mention the art and agony of this:  
   **Art**
- * build it for minimum cost with optimum requirements 
- * The art of this is to build it for minimum area. Therefore 
- * For dense-routing 
+ * Build it for minimum cost with optimum requirements
+ * The art of this is to build it for minimum area.
+ * If the connectors or headers possess symmetric pin-out, place the main component that would be connected to it symmetric with respect to it.
+ * Put all the info for PCB-designer to review in document layer.
+ * Put all the info for System-builder or user to review in Silk-screen Layer.
 
   **Agony**
- * build it for minimum cost with optimum requirements 
- * The art of this is to build it for minimum area. Therefore 
- * For dense-routing 
+ * Never put Text with metal (when you have option).
+ * No point to put silk-screen text beneath the component.
+ * Don't skip drawing if you have any keep-out or your components body that are touching PCB in silk-screen and check manually, if it has anything on its way. 
  
 1. [Placing Order](http://www.4pcb.com/media/basic-design-requirement-order-process.pdf): After you are done with your layout, when place the order by 'order now' button at menu-bar, it will automatically check DRC, LVS and produce gerber.  Always remember LVS, DRC are formal procedure for creating gerber, and definitely help you for debug and make success, but they are not any substitute of your intellectual visualization or depth in knowledge about your circuit.  
 
