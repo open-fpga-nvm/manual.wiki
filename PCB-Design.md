@@ -4,13 +4,13 @@ _Custom Printed Circuit Daughter Board for proper connection with memory control
 This short guidance will direct you from selecting the right vendor for PCB to assembling it. In this case, the purpose of our PCB is to connect NVM  to memory controller development board. 
 
 If you are using same development board and NVM like ours:
-* Nexys-3 FPGA development board to build the memory controller and its VHDCI expansion for connection to NVM  
+* Nexys-3 FPGA development board to build the memory controller and its VHDCI expansion for connecting NVM  
 * [MRAM-MR2A16A](http://www.everspin.com/family/mr2a16a), TLC-NandFlash-MT29F64G08EBAA as for NVM
  
 You may directly use our [gerber files](https://github.com/lubmn/PCB/blob/master/NANDtlc_daughter_board_op1.fab) and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
 
 #Steps and Procedures
-This demonstration is for the beginners, and also it is assumed that you have total understanding of your system-schematic that you are building on PCB; If you are not a beginner you may like to skip this part and directly --> i) Download PCB layout tool ii) Select components iii) Produce PCB and iv) Assemble it. The whole process should not take more than a week, and for experts this kind of PCB could be less than a day job to finish.....  
+This demonstration is for the beginners, and also it is assumed that you have complete understanding of your system-schematic that you are building on PCB; If you are not a beginner you may like to skip this part and directly --> i) Download PCB layout tool ii) Select components iii) Produce PCB and iv) Assemble it. The whole design cycle may take as long as couple of weeks or as short as couple of days depending on designer's expert level and manufacturer's turnaround time plus shipping and handling delay.....  
  
 
 For beginners like me I got to go through following questions, procedures, steps and have learnt from my own mistake.  
@@ -81,7 +81,7 @@ As you have already known the system you are building, and have chosen your comp
 1. [Placing Order](http://www.4pcb.com/media/basic-design-requirement-order-process.pdf): After you are done with your layout, when place the order by 'order now' button at menu-bar, it will automatically check DRC, LVS and produce gerber.  Always remember LVS, DRC are formal procedure for creating gerber, and definitely help you for debug and make success, but they are not any substitute of your intellectual visualization or depth in knowledge about your circuit.  
 
 ###Assemble
-...... under developed.......
+...... under development.......
 
 # CAMELAB NVM PCB Figures and Files
 * NVM Spec
@@ -89,19 +89,18 @@ As you have already known the system you are building, and have chosen your comp
   + [TLC-Nand]()
   + [PCM]()
 * PCB Component Footprints 
-  + MRAM-DIP-Socket
-  + TLC-Nand-DIP-Socket
-  + PCM-DIP-Socket
-  + VHDCI Connectors
-  + SATA Connectors
+  + [DIP-Socket](http://www.precidip.com/eMagStudio/2012-12-12/DIL_SIL_TO_SOCKETS/index.html#/1/)
+  + [Pin Header](http://www.digikey.com/product-detail/en/350-10-132-00-001101/1212-1139-ND/3757389)
+  + [VHDCI Connectors](http://www.molex.com/pdm_docs/sd/714300008_sd.pdf)
+  + [SATA Connectors](http://www.molex.com/pdm_docs/sd/877030001_sd.pdf)
 * Gerber Files
   + [MRAM](https://github.com/lubmn/PCB)
   + [TLC-Nand](https://github.com/lubmn/PCB/blob/master/NANDtlc_daughter_board_op1.fab)
   + [PCM]()
 * NVM : FPGA-board-VHDCI connection
-  + MRAM
-  + TLC-Nand
-  + PCM
+  + [MRAM]()
+  + [TLC-Nand]()
+  + [PCM]()
   
 #Links to Helpful Tools and Tutorials
 * PCB Tools
@@ -111,10 +110,14 @@ As you have already known the system you are building, and have chosen your comp
 
 * Helpful Tutorials for PCB
   + [David's](http://en.wikipedia.org/wiki/David_L._Jones)--> [PCB tutorial](http://server.ibfriedrich.com/wiki/ibfwikien/images/d/da/PCB_Layout_Tutorial_e.pdf)
-  + [Component Creation With PCB Artist]()
-  + [Schematic for PCB]()
-  + [PCB Layout]()
-  + [Placing order]()
+  + [Component Creation with PCB Artist]()
+  + [Building Schematic for PCB with PCB Artist]()
+  + [PCB Layout with PCB Artist]()
+  + [Placing order with PCB Artist]()
+  + [How to build your board schematic]()
+  + [Best Practices for PCB]()
+  + [PCB basic]()
+
 
 * Component Search web
   + [America II Electronics](http://www.americaii.com) 
@@ -131,4 +134,22 @@ As you have already known the system you are building, and have chosen your comp
 #PCB Drawing
   + MRAM![](https://github.com/lubmn/pcbpdf/blob/master/pcb_mram.png)
   + TLC-Nand![](https://github.com/lubmn/pcbpdf/blob/master/pcb_tlcNand.png)
-  + PCM
+  + PCM![]()
+
+#My Design CONS
+Though the daughter board design meet the purpose, the best design practice may not be followed, as we are far away from critical condition. Still I like to mention it for future improvement:
+* Schematic Cons
+* Layout Cons
+ Take a look at the TLC-Nand above try to tell how we can improve. If you guess already thats right:
+  - Not have designed for minimum Area, even with 2 metal layers.
+  - Traces are not for minimum possible resistance routing.
+  - Right angle trace turn can be avoided more.
+  - GND between SATA to NVM can easily have approximately 1/5th of route
+  - Though Vcc to R-pull-up and R-pull-up to R/B# pin share the same current path, trace-widths are different
+
+Make Comments if you observe anymore.
+
+
+...................  
+
+
