@@ -35,6 +35,6 @@ CAMELAB Memory Empirical Data Generator **NVM-CHARADE** is targeting to achieve 
 * Speed-test Mode 
  
 
-[How to Setup](Setup)
+#[How to Setup](Setup)
 
-[System structure](Structure)
+#[System structure](Structure)
