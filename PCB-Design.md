@@ -31,8 +31,8 @@ For chosing PCB tools you may look for
  * Efficient Auto-routing and Autoplacement  
  * Easy to remember hotkeys 
  * Smooth learning curve
- * Manageable libraries 
- * kernel compatibility, 
+ * Manageable libraries and files 
+ * kernel compatibility  
  * 3D view etc, and last but not the least 
  * Pricing  
 
@@ -42,7 +42,7 @@ The most popular today's PCB layout tools are Cadence Allegro, Mentor Graphics P
 ###Select Components
 Before designing the PCB you have to decide on your components, because that's the particular footprint You will be drawing. Some are pretty specific you may not have much option to chose from. While same kind of components may be offered from various vendors with different footprint. Decision should have been done depending on 
  * Price
- * [Footprint](Appendix)
+ * Footprint
  * Minimum quantity to order and number of quantity you like to have
  
 There are various reliable websites you can search and order your components, like [Digikey](http://www.digikey.com/), [Amazon](http://www.amazon.com/). You may like to order in bunches for common components like pin-headers or sockets, while any particular pricy one should be ordered the amount you need. Sometimes to get specific research components, could be challenging, as they may not be in production or distributor would only agree to supply in gigantic amount. We get little dilemma to find out Micron TLC-NandFlash for small-quantity of 20pcs; whereas distributor don't agree to sell or send even samples, if it is less than 2000 pcs. I like to thank [America II Electronics](http://www.americaii.com) to help us for solving this issue by supplying 20 pcs of TLC-NandFlash. You should prepare complete [_BOM_](Appendix) at this point. 
@@ -52,35 +52,40 @@ In our case, for each TLC-NandFlash PCB we required
  * One [SATA connector](http://www.digikey.com/product-detail/en/0877030001/WM19111-ND/1499168) to connect our power measurement board
  * Two 24-0.1"pitch DIP socket strips(breakable) to plug in 48 pin DIP sockets for TLC-Nand
  * Bunches of pin headers (>50 counts) for alternate line option and debug/probing.   
-We also used VHDCI cable connector (male to male type, as both of our development board and PCB has male type VHDCI), and [header-jumper](http://www.amazon.com/2-54mm-Standard-Circuit-Shunts-Jumper/dp/B00HR8DGZO) for line selection.
+We also used [VHDCI cable connector](https://www.digilentinc.com/Products/Catalog.cfm?NavPath=2,393&Cat=3#VHDCI-M2M-CABLE) (male to male type, as both of our development board and PCB has male type VHDCI), and [header-jumper](http://www.amazon.com/2-54mm-Standard-Circuit-Shunts-Jumper/dp/B00HR8DGZO) for line selection.
   
 ###Produce PCB
-As you have already known the system you are building, and have chosen your components, now you are ready to layout the PCB. For successful PCB production and avoiding trial and error reciprocity, either you should develop your system and test it using breadboard, or build and test it with schematic. All the renowned PCB tools offer schematic along with it but not testability. You may use Verilog-A/VHDL-AMS to perform any system level testing, incase you are building a complicated, zero tolerance and 1st part success; but that is an another story and not followed by us, as ours is a simple straightforward case. We have tested it partly with breadboard and layout ours using PCB Artist. As an advanced designer you may directly layout your PCB without component and schematic, still here I am including the steps I have followed (but not detail procedure of PCB-artist-tool: go through PCB-artist-help wizard for that) which is kind of typical and some additional tips those were taken in account to:
+As you have already known the system you are building, and have chosen your components, now you are ready to layout the PCB. For successful PCB production and avoiding trial and error repetition, if you are building the system for the first time, either you should develop your system and test it using breadboard, or build and test it with schematic. All the renowned PCB tools offer schematic along with it but not testability. You may use Verilog-A/VHDL-AMS to perform any system level testing, incase you are building a complicated, zero tolerance and 1st part success; but that is an another story and has not been followed here, as ours is a simple straightforward case. We have tested partly with breadboard and layout ours using PCB Artist. As an advanced designer, you may directly layout your PCB without component and schematic, still here I am including the steps I have followed (but not detail procedure of PCB-artist-tool: go through PCB-artist-help wizard for that) which is kind of typical and some additional tips those were taken in account to:
 
-1. Know your tools: If you are a first time PCB designer you go through PCB artist's [video tutorial](http://www.4pcb.com/pcb-software-tips-tools.html). You should be familiar with the structure, location, hot keys, terms, rules etc. you may like to go through once 'PCB-Artist Help->Contents', when you open PCB-Artist first.   
+1. [Know your tools](http://www.4pcb.com/pcb-software-tips-tools.html): If you are a first time PCB designer you go through PCB artist's [video tutorial](http://www.4pcb.com/pcb-software-tips-tools.html). You should be familiar with the structure, location, hot keys, terms, rules etc. you may like to go through once 'PCB-Artist Help->Contents', when you open PCB-Artist first. 
+  
 1. [Create Component:](http://www.4pcb.com/downloads/pcbartist/PCBArtistLibraryTutorial.pdf) For this, three basic steps you will do: 
   1.  Create schematic symbol: for using it in your PCB schematic, 
   1.  Create PCB symbol: This is the physical footprint your are laying-out that will be used in you PCB, and 
-  1.  Create Component: for making consistency between your schematic and layout. 
+  1.  Create Component: for making consistency between your schematic and layout.                               
+  There are thousands of components available and ready to use from millions/billions of components in the market. Don't spend any time to look for available library to your tool. Rather build your own, that will take much more shorter time than you could imagine; once you are familiar with the tools and PCB-basic, it won't take more than 10-20 mins with a regular footprint one. But some tricky one like [VHDCI-68](http://www.molex.com/pdm_docs/sd/714300008_sd.pdf) could take longer time. As a first time PCB designer, and I got to draw it before seeing it physically, I needed more than 2days to complete it. Whatever the time it may take, you have to have 100% precisely-accurate footprint period. Your selected-component-vendor is supposed to provide every information for the footprint, like in our case we use [VHDCI](http://www.molex.com/pdm_docs/sd/714300008_sd.pdf), and [SATA](http://www.molex.com/pdm_docs/sd/877030001_sd.pdf) connector.  For creating footprint/PCB Symbol here what I will recommend:
 
-There are thousands of components available and ready to use from millions/billions of components in the market. Don't spend any time to look for available library to your tool. Rather build your own, that will take much more shorter time than you could imagine; once you are familiar with the tools and PCB-basic, it won't take more than 10-20 mins with a regular footprint one. But some tricky one like [VHDCI-68](http://www.molex.com/pdm_docs/sd/714300008_sd.pdf) could take longer time. As a first time PCB designer, and I got to draw it before seeing it physically, I needed more than 2days to complete it. Whatever the time it may take, you have to have 100% precisely-accurate footprint period. Your selected-component-vendor is supposed to provide every information for the footprint, like in our case we use [VHDCI](http://www.molex.com/pdm_docs/sd/714300008_sd.pdf), and [SATA](http://www.molex.com/pdm_docs/sd/877030001_sd.pdf) connector.  For creating footprint/PCB Symbol here what I will recommend:
- * Take a look at the physical Component, this 3D understanding will really help you to realize every perspective of the [_footprint_](Appendix). 
- * Always keep record your helpful/required dimension using text(using [_documentation layer_](Appendix) may be) in you footprint file; you may need to check it later. 
- * It is handy to put any useful information like Manufacture# in [silkscreen](Appendix). 
- * To make hole, I used through-hole pads with hole size greater than pad size, which will show warning while [_DRC_](Appendix)-checking but save money and time for assemble.
- * When you reach to the critical dimensional range of your manufacture, for assuring higher possibility of success you may need to take special modification which may result in conflicting [_DRC_](Appendix). 
+ - Take a look at the physical Component, this 3D understanding will really help you to realize every perspective of the [_footprint_](Appendix). 
+ - Always keep record your helpful/required dimension using text(using [_documentation layer_](Appendix) may be) in your component's footprint file; you may need to check it later. 
+ - It is handy to put any useful information like Manufacture# in [_silkscreen_](Appendix). 
+ - To make hole, I used through-hole pads with hole size greater than pad size, which will show warning while [_DRC_](Appendix)-checking but save money and time for assemble.
+ - When you reach to the [_critical dimensional range_](Appendix) of your manufacture, for assuring higher possibility of success you may need to take special modification which may result in conflicting [_DRC_](Appendix), yet you know will cause no error. 
+
+1. [PCB Schematic](http://www.4pcb.com/pcb-software-tips-tools.html): If you are a pro, you may like to avoid creating schematic for a trivial case and can directly layout PCB. I highly recommend to create Schematic, review once more your system, go through specification of each part you are using, know about any development board you are connecting, know about your power supply, consider rating of each pin of every component etc, consider the speed that each pin may get or provide; you should also know if you have any [static-sensitive](Appendix) pin in your electronic component, calculate values for any passive elements like capacitor/resistor/inductor if you may required. For e.g. for our TLC-NandFlash we need pull up resistors for ready/busy pin. I have simply chosen its value of 2.2 K-ohm, from Resistor-Current curve provided in the product specification, so that current to that node would remain less than 2mA and assuming Cout<10pF which means RC-time constant is faster than 22ns. I found the next link good enough for having detail conception of [Pull-Up-Resistor Calculation](http://www.edn.com/design/analog/4371297/Design-calculations-for-robust-I2C-communications). 
  
-1. [PCB Schematic](http://www.4pcb.com/pcb-software-tips-tools.html): If you are a pro, you may like to avoid creating schematic for a trivial case and can directly layout PCB. I highly recommend to create Schematic, review once more your system, go through specification of each part you are using, know about any development board you are connecting, know about your power supply, consider rating of each pin of every component etc, consider the speed that each pin may get or provide; you should also know if you have any [static-sensitive](Appendix) pin in your electronic component, calculate values for any passive elements like capacitor/resistor/inductor if you may required. For e.g. for our TLC-NandFlash we need pull up resistors for ready/busy pin. I have simply chosen its value of 2.2 K-ohm, from Resistor-Current curve provided in the product specification, so that current to that node would remain less than 2mA and assuming Cout<10pF which means RC-time constant is faster than 22ns. I found the next link good enough for having detail conception of [Pull-Up-Resistor Calculation](http://www.edn.com/design/analog/4371297/Design-calculations-for-robust-I2C-communications).  
 1. [PCB Layout](http://www.4pcb.com/pcb-software-tips-tools.html): So this is the main thing for what we are talking all these. Procedures and steps are mentioned well enough in [advanced circuit's web](http://www.4pcb.com/pcb-software-tips-tools.html). Here I will mention the art of this:
  * build it for minimum cost with optimum requirements 
  * The art of this is to build it for minimum area. Therefore 
- * For dense-routing  
+ * For dense-routing 
+........
+ 
 1. [Placing Order](http://www.4pcb.com/media/basic-design-requirement-order-process.pdf): After you are done with your layout, when place the order by 'order now' button at menu-bar, it will automatically check DRC, LVS and produce gerber.  Always remember LVS, DRC are formal procedure for creating gerber, and definitely help you for debug and make success, but they are not any substitute of your intellectual visualization or depth in knowledge about your circuit.  
 
 ###Assemble
+...... under developed.......
 
-## CAMELAB NVM PCB Files
-1. Component Footprints
+# CAMELAB NVM PCB Figures and Files
+1. Component Footprints (pdf)
  * MRAM-DIP-Socket
  * TLC-Nand-DIP-Socket
  * PCM-DIP-Socket
