@@ -10,7 +10,7 @@ If you are using same development board and NVM like ours:
 You may directly use our [gerber files](https://github.com/lubmn/PCB/blob/master/NANDtlc_daughter_board_op1.fab) and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
 
 #Steps and Procedures
-This demonstration is for the beginners, and also it is assumed that you have complete understanding of your system-schematic that you are building on PCB; If you are not a beginner you may like to skip this part and directly --> i) Download PCB layout tool ii) Select components iii) Produce PCB and iv) Assemble it. The whole design cycle may take as long as couple of weeks or as short as couple of days depending on designer's expert level and manufacturer's turnaround time plus shipping and handling delay.....  
+This demonstration is for the beginners, who have basics on PCB and complete understanding of system-schematic; If you are not a beginner you may like to skip this part and directly --> i) Download PCB layout tool ii) Select components iii) Produce PCB and iv) Assemble it. The whole design cycle may take as long as couple of weeks or as short as couple of days depending on designer's expert level and manufacturer's turnaround time plus shipping and handling delay.....  
  
 
 For beginners like me I got to go through following questions, procedures, steps and have learnt from my own mistake.  
@@ -62,9 +62,10 @@ As you have already known the system you are building, and have chosen your comp
 1. [Create Component:](http://www.4pcb.com/downloads/pcbartist/PCBArtistLibraryTutorial.pdf) For this, three basic steps you will do: 
   1.  Create schematic symbol: for using it in your PCB schematic, 
   1.  Create PCB symbol: This is the physical footprint your are laying-out that will be used in you PCB, and 
-  1.  Create Component: for making consistency between your schematic and layout.                               
-  There are thousands of components available and ready to use from millions/billions of components in the market. Don't spend any time to look for available library to your tool. Rather build your own, that will take much more shorter time than you could imagine; once you are familiar with the tools and PCB-basic, it won't take more than 10-20 mins with a regular footprint one. But some tricky one like [VHDCI-68](http://www.molex.com/pdm_docs/sd/714300008_sd.pdf) could take longer time. As a first time PCB designer, and I got to draw it before seeing it physically, I needed more than 2days to complete it. Whatever the time it may take, you have to have 100% precisely-accurate footprint period. Your selected-component-vendor is supposed to provide every information for the footprint, like in our case we use [VHDCI](http://www.molex.com/pdm_docs/sd/714300008_sd.pdf), and [SATA](http://www.molex.com/pdm_docs/sd/877030001_sd.pdf) connector.  For creating footprint/PCB Symbol here what I will recommend:
+  1.  Create Component: for making consistency between your schematic and layout.                                
+  There are thousands of components available and ready to use from millions/billions of components in the market. Don't spend any time to look for available library to your tool. Rather build your own, that will take much more shorter time than you could imagine; once you are familiar with the tools and PCB-basic, it won't take more than 10-20 mins with a regular footprint one. But some tricky one like [VHDCI-68](http://www.molex.com/pdm_docs/sd/714300008_sd.pdf) could take longer time. Whatever the time it may take, you have to have 100% precisely-accurate footprint period. Your selected-component-vendor is supposed to provide every information for the footprint, like in our case we use [VHDCI](http://www.molex.com/pdm_docs/sd/714300008_sd.pdf), and [SATA](http://www.molex.com/pdm_docs/sd/877030001_sd.pdf) connector.
 
+  For creating footprint/PCB Symbol here what I will recommend:
  - Take a look at the physical Component, this 3D understanding will really help you to realize every perspective of the [_footprint_](Appendix). 
  - Always keep record your helpful/required dimension using text(using [_documentation layer_](Appendix) may be) in your component's footprint file; you may need to check it later. 
  - It is handy to put any useful information like Manufacture# in [_silkscreen_](Appendix). 
@@ -83,7 +84,7 @@ As you have already known the system you are building, and have chosen your comp
 ###Assemble
 ...... under development.......
 
-# CAMELAB NVM PCB Figures and Files
+#FootPrints Files and Figures
 * NVM Spec
   + [MRAM]()
   + [TLC-Nand]()
