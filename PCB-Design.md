@@ -57,7 +57,7 @@ We also used [VHDCI cable connector](https://www.digilentinc.com/Products/Catalo
 ###Produce PCB
 As you have already known the system you are building, and have chosen your components, now you are ready to layout the PCB. For successful PCB production and avoiding trial and error repetition, if you are building the system for the first time, either you should develop your system and test it using breadboard, or build and test it with schematic. All the renowned PCB tools offer schematic along with it but not testability. You may use Verilog-A/VHDL-AMS to perform any system level testing, incase you are building a complicated, zero tolerance and 1st part success; but that is an another story and has not been followed here, as ours is a simple straightforward case. We have tested partly with breadboard and layout ours using PCB Artist. As an advanced designer, you may directly layout your PCB without component and schematic, still here I am including the steps I have followed (but not detail procedure of PCB-artist-tool: go through PCB-artist-help wizard for that) which is kind of typical and some additional tips those were taken in account to:
 
-1. [Know your tools](http://www.4pcb.com/pcb-software-tips-tools.html): If you are a first time PCB designer you go through PCB artist's [video tutorial](http://www.4pcb.com/pcb-software-tips-tools.html). You should be familiar with the structure, location, hot keys, terms, rules etc. you may like to go through once 'PCB-Artist Help->Contents', when you open PCB-Artist first. 
+1. [Know your tools](http://www.4pcb.com/pcb-software-tips-tools.html): If you are a first time PCB designer you go through PCB artist's [video tutorial](http://www.4pcb.com/pcb-software-tips-tools.html). You should be familiar with the file-structure, location, hot keys, terms, rules, co-ordinate-system, grids etc. you may like to go through once 'PCB-Artist Help->Contents', when you open PCB-Artist first. 
   
 1. [Create Component:](http://www.4pcb.com/downloads/pcbartist/PCBArtistLibraryTutorial.pdf) For this, three basic steps you will do: 
   1.  Create schematic symbol: for using it in your PCB schematic, 
@@ -74,7 +74,13 @@ As you have already known the system you are building, and have chosen your comp
 
 1. [PCB Schematic](http://www.4pcb.com/pcb-software-tips-tools.html): If you are a pro, you may like to avoid creating schematic for a trivial case and can directly layout PCB. I highly recommend to create Schematic, review once more your system, go through specification of each part you are using, know about any development board you are connecting, know about your power supply, consider rating of each pin of every component etc, consider the speed that each pin may get or provide; you should also know if you have any [_static-sensitive_](Appendix) pin in your electronic component, calculate values for any passive elements like capacitor/resistor/inductor if you may required. For e.g. for our TLC-NandFlash we need pull up resistors for ready/busy pin. I have simply chosen its value of 2.2 K-ohm, from Resistor-Current curve provided in the product specification, so that current to that node would remain less than 2mA and assuming Cout<10pF which means RC-time constant is faster than 22ns. I found the next link good enough for having detail conception of [Pull-Up-Resistor Calculation](http://www.edn.com/design/analog/4371297/Design-calculations-for-robust-I2C-communications). 
  
-1. [PCB Layout](http://www.4pcb.com/pcb-software-tips-tools.html): So this is the main thing for what we are talking all these. Procedures and steps are mentioned well enough in [advanced circuit's web](http://www.4pcb.com/pcb-software-tips-tools.html). Here I will mention the art of this:
+1. [PCB Layout](http://www.4pcb.com/pcb-software-tips-tools.html): So this is the main thing for what we are talking all these. Procedures and steps are mentioned well enough in [advanced circuit's web](http://www.4pcb.com/pcb-software-tips-tools.html). Here I will mention the art and agony of this:  
+  **Art**
+ * build it for minimum cost with optimum requirements 
+ * The art of this is to build it for minimum area. Therefore 
+ * For dense-routing 
+
+  **Agony**
  * build it for minimum cost with optimum requirements 
  * The art of this is to build it for minimum area. Therefore 
  * For dense-routing 
