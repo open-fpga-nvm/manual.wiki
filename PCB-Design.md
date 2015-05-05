@@ -97,7 +97,7 @@ As you have already known the system you are building, and have chosen your comp
 * Gerber Files
   + [MRAM](https://github.com/lubmn/PCB)
   + [TLC-Nand](https://github.com/lubmn/PCB/blob/master/NANDtlc_daughter_board_op1.fab)
-  + [PCM](https://github.com/lubmn/PCB)
+  + [PCM]()
 * NVM : FPGA-board-VHDCI connection
   + MRAM
   + TLC-Nand
@@ -129,6 +129,6 @@ As you have already known the system you are building, and have chosen your comp
   + [Other](http://daycounter.com/Calculators/)
 
 #PCB Drawing
-  + MRAM![](https://github.com/lubmn/pcbpdf.git)
+  + [MRAM]![](https://github.com/lubmn/pcbpdf/blob/master/pcb_mram.png)
   + TLC-Nand
   + PCM
