@@ -129,6 +129,6 @@ As you have already known the system you are building, and have chosen your comp
   + [Other](http://daycounter.com/Calculators/)
 
 #PCB Drawing
-  + [MRAM]![](https://github.com/lubmn/pcbpdf/blob/master/pcb_mram.png)
-  + TLC-Nand
+  + MRAM![](https://github.com/lubmn/pcbpdf/blob/master/pcb_mram.png)
+  + TLC-Nand![](https://github.com/lubmn/pcbpdf/blob/master/pcb_tlcNand.png)
   + PCM
