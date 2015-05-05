@@ -79,8 +79,9 @@ As you have already known the system you are building, and have chosen your comp
  * Build it for minimum cost with optimum requirements
  * The art of this is to build it for minimum area.
  * If the connectors or headers possess symmetric pin-out, place the main component that would be connected to it symmetric with respect to it.
- * Put all the info for PCB-designer to review in document layer.
- * Put all the info for System-builder or user to review in Silk-screen Layer.
+ * Calculate your trace width for power bus for maximum possible current. The beautiful art is, current cannot escape through the shortest resistive path but divide into all possible path according to their conductance. Its important you know the worst current density of your trace.
+ * Put all the info for PCB-designer to review with document layer.
+ * Put all the info for System-builder or user to review with silk-screen Layer.
 
   **Agony**
  * Never put Text with metal (when you have option).
