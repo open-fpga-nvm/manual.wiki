@@ -71,13 +71,12 @@ As you have already known the system you are building, and have chosen your comp
  - To make hole, I used through-hole pads with hole size greater than pad size, which will show warning while [_DRC_](Appendix)-checking but save money and time for assemble.
  - When you reach to the [_critical dimensional range_](Appendix) of your manufacture, for assuring higher possibility of success you may need to take special modification which may result in conflicting [_DRC_](Appendix), yet you know will cause no error. 
 
-1. [PCB Schematic](http://www.4pcb.com/pcb-software-tips-tools.html): If you are a pro, you may like to avoid creating schematic for a trivial case and can directly layout PCB. I highly recommend to create Schematic, review once more your system, go through specification of each part you are using, know about any development board you are connecting, know about your power supply, consider rating of each pin of every component etc, consider the speed that each pin may get or provide; you should also know if you have any [static-sensitive](Appendix) pin in your electronic component, calculate values for any passive elements like capacitor/resistor/inductor if you may required. For e.g. for our TLC-NandFlash we need pull up resistors for ready/busy pin. I have simply chosen its value of 2.2 K-ohm, from Resistor-Current curve provided in the product specification, so that current to that node would remain less than 2mA and assuming Cout<10pF which means RC-time constant is faster than 22ns. I found the next link good enough for having detail conception of [Pull-Up-Resistor Calculation](http://www.edn.com/design/analog/4371297/Design-calculations-for-robust-I2C-communications). 
+1. [PCB Schematic](http://www.4pcb.com/pcb-software-tips-tools.html): If you are a pro, you may like to avoid creating schematic for a trivial case and can directly layout PCB. I highly recommend to create Schematic, review once more your system, go through specification of each part you are using, know about any development board you are connecting, know about your power supply, consider rating of each pin of every component etc, consider the speed that each pin may get or provide; you should also know if you have any [_static-sensitive_](Appendix) pin in your electronic component, calculate values for any passive elements like capacitor/resistor/inductor if you may required. For e.g. for our TLC-NandFlash we need pull up resistors for ready/busy pin. I have simply chosen its value of 2.2 K-ohm, from Resistor-Current curve provided in the product specification, so that current to that node would remain less than 2mA and assuming Cout<10pF which means RC-time constant is faster than 22ns. I found the next link good enough for having detail conception of [Pull-Up-Resistor Calculation](http://www.edn.com/design/analog/4371297/Design-calculations-for-robust-I2C-communications). 
  
 1. [PCB Layout](http://www.4pcb.com/pcb-software-tips-tools.html): So this is the main thing for what we are talking all these. Procedures and steps are mentioned well enough in [advanced circuit's web](http://www.4pcb.com/pcb-software-tips-tools.html). Here I will mention the art of this:
  * build it for minimum cost with optimum requirements 
  * The art of this is to build it for minimum area. Therefore 
  * For dense-routing 
-........
  
 1. [Placing Order](http://www.4pcb.com/media/basic-design-requirement-order-process.pdf): After you are done with your layout, when place the order by 'order now' button at menu-bar, it will automatically check DRC, LVS and produce gerber.  Always remember LVS, DRC are formal procedure for creating gerber, and definitely help you for debug and make success, but they are not any substitute of your intellectual visualization or depth in knowledge about your circuit.  
 
@@ -85,28 +84,24 @@ As you have already known the system you are building, and have chosen your comp
 ...... under developed.......
 
 # CAMELAB NVM PCB Figures and Files
-1. Component Footprints (pdf)
- * MRAM-DIP-Socket
- * TLC-Nand-DIP-Socket
- * PCM-DIP-Socket
- * VHDCI Connectors
- * SATA Connectors
-1. Gerber Files
-  * MRAM
-  * TLC-Nand
-  * PCM
-
-## Pin Connection
-1. Memory I/O
-  * MRAM
-  * TLC-Nand
-  * PCM
-1. VHDCI Expansion in Nexys3 for Spartan-6
-
-### Memory : Spartan6 connection
-* MRAM
-* TLC-Nand
-* PCM
+* NVM Spec
+  + [MRAM]()
+  + [TLC-Nand]()
+  + [PCM]()
+* PCB Component Footprints 
+  + MRAM-DIP-Socket
+  + TLC-Nand-DIP-Socket
+  + PCM-DIP-Socket
+  + VHDCI Connectors
+  + SATA Connectors
+* Gerber Files
+  + [MRAM](https://github.com/lubmn/PCB)
+  + [TLC-Nand](https://github.com/lubmn/PCB/blob/master/NANDtlc_daughter_board_op1.fab)
+  + [PCM](https://github.com/lubmn/PCB)
+* NVM : FPGA-board-VHDCI connection
+  + MRAM
+  + TLC-Nand
+  + PCM
   
 #Links to Helpful Tools and Tutorials
 * PCB Tools
@@ -132,3 +127,8 @@ As you have already known the system you are building, and have chosen your comp
   + [Trace Width](http://www.4pcb.com/trace-width-calculator.html)
   + [Unit Converters](http://www.4pcb.com/metric-converter.html)
   + [Other](http://daycounter.com/Calculators/)
+
+#PCB Drawing
+  + MRAM![](https://github.com/lubmn/pcbpdf/blob/master/PCB_%20NANDtlc_daughter_board_op2_v2.pdf)
+  + TLC-Nand
+  + PCM
