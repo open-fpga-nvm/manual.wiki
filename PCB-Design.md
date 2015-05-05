@@ -139,17 +139,20 @@ As you have already known the system you are building, and have chosen your comp
 
 #My Design CONS
 Though the daughter board design meet the purpose, the best design practice may not be followed, as we are far away from critical condition. Still I like to mention it for future improvement:
-* Schematic Cons
-* Layout Cons
- Take a look at the TLC-Nand above try to tell how we can improve. If you guess already thats right:
+
+###Schematic Cons
+
+###Layout Cons
+ 
+Take a look at the TLC-Nand above try to tell how we can improve. If you guess already thats right:
   - Not have designed for minimum Area, even with 2 metal layers.
   - Traces are not for minimum possible resistance routing.
   - Right angle trace turn can be avoided more.
   - GND between SATA to NVM can easily have approximately 1/5th of route
   - Though Vcc to R-pull-up and R-pull-up to R/B# pin share the same current path, trace-widths are different
+  - One life ending error which may kill the Design--> VHDCI Vcc trace-bridge via (the one near to PCB edge) was chosen all-layer, which cause direct contact with VHDCI-body frame (which is metallic for our case) may often keep grounded, that may result Vcc short circuit. We fix it by PCB-corrector patch during assembly on that particular via-contact. 
 
 Make Comments if you observe anymore.
 
 
 ...................  
-
