@@ -114,8 +114,8 @@ As you have already known the system you are building, and have chosen your comp
   + [TLC-Nand](https://github.com/lubmn/PCB/blob/master/NANDtlc_daughter_board_op1.fab)
   + [PCM]()
 * NVM : FPGA-board-VHDCI connection
-  + [MRAM]()
-  + [TLC-Nand]()
+  + [MRAM](https://github.com/lubmn/pcbpdf/blob/master/MRAM_VHDCI_conn.png)
+  + [TLC-Nand](https://github.com/lubmn/pcbpdf/blob/master/tlcNand_VHDCI_conn.png)
   + [PCM]()
   
 #Links to Helpful Tools and Tutorials
