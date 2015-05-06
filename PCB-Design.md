@@ -99,7 +99,7 @@ As you have already known the system you are building, and have chosen your comp
 ###Assemble
 ...... under development.......
 
-#FootPrints, Files and Figures
+#NVM-PCB FootPrints, Files and Figures
 * NVM Spec
   + [MRAM](http://www.everspin.com/family/mr2a16a)
   + [TLC-Nand](http://www.micron.com/parts/nand-flash/mass-storage/mt29f64g08ebaaawp?pc={9E356F28-3F5E-4FF7-A8D5-657A26EC58BE})
@@ -118,22 +118,23 @@ As you have already known the system you are building, and have chosen your comp
   + [TLC-Nand](https://github.com/lubmn/pcbpdf/blob/master/tlcNand_VHDCI_conn.png)
   + [PCM]()
   
-#Links to Helpful Tools and Tutorials
+#Helpful Tools and Tutorials
 * PCB Tools
   + [Install PCB Artist](http://www.4pcb.com/free-pcb-layout-software/?gclid=COGniuG9j8UCFQopaQodQUgAnw)
-  + [Link to Eagle]()
-  + [Link to Allegro]()
+  + [Link to Eagle](http://www.cadsoftusa.com/download-eagle/)
+  + [Link to Allegro](http://www.cadence.com/products/pcb/pages/downloads.aspx)
 
 * Helpful Tutorials for PCB
+  + [PCB basic](http://en.wikipedia.org/wiki/Printed_circuit_board)
+  + [How to build your board schematic](http://www.frontdoor.biz/HowToPCB/HowToPCB-Schematics.html)
+  + [Best Practices for PCB](http://www.edn.com/electronics-blogs/all-aboard-/4429390/Ten-best-practices-of-PCB-design)
   + [David's](http://en.wikipedia.org/wiki/David_L._Jones)--> [PCB tutorial](http://server.ibfriedrich.com/wiki/ibfwikien/images/d/da/PCB_Layout_Tutorial_e.pdf)
-  + [Component Creation with PCB Artist]()
-  + [Building Schematic for PCB with PCB Artist]()
-  + [PCB Layout with PCB Artist]()
-  + [Placing order with PCB Artist]()
-  + [How to build your board schematic]()
-  + [Best Practices for PCB]()
-  + [PCB basic]()
 
+* PCB Artist Tutorials
+  + [Component Creation with PCB Artist](http://www.4pcb.com/downloads/pcbartist/PCBArtistLibraryTutorial.pdf)
+  + [Building Schematic for PCB with PCB Artist](http://www.4pcb.com/media/PCBArtistLibraryTutorial.pdf)
+  + [PCB Layout with PCB Artist](http://www.4pcb.com/media/PCBArtistLibraryTutorial.pdf)
+  + [Placing order with PCB Artist](http://www.4pcb.com/media/basic-design-requirement-order-process.pdf)
 
 * Component Search web
   + [America II Electronics](http://www.americaii.com) 
