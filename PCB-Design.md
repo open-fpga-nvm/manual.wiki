@@ -10,7 +10,7 @@ If you are using same development board and NVM like ours:
 You may directly use our [gerber files](https://github.com/lubmn/PCB/blob/master/NANDtlc_daughter_board_op1.fab) and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
 
 #Steps and Procedures
-This demonstration is for the beginners, who have basics on PCB and complete understanding of system-schematic; If you are not a beginner you may like to skip this part and directly --> i) Download PCB layout tool ii) Select components iii) Produce PCB and iv) Assemble it. The whole design cycle may take as long as couple of weeks or as short as couple of days depending on designer's expert level and manufacturer's turnaround time plus shipping and handling delay.....  
+This demonstration is for the PCB-beginners, who have PCB-basics and complete understanding of system-schematic; If you are not a beginner you may like to skip this part and directly --> i) Download PCB tool ii) Select components iii) Produce PCB and iv) Assemble it. The whole design cycle may take as long as couple of weeks or as short as couple of days depending on designer's expert level and manufacturer's turnaround time plus shipping and handling delay.....  
  
 
 For beginners like me I got to go through following questions, procedures, steps and have learnt from my own mistake.  
@@ -43,6 +43,7 @@ The most popular today's PCB layout tools are Cadence Allegro, Mentor Graphics P
 Before designing the PCB you have to decide on your components, because that's the particular footprint You will be drawing. Some are pretty specific you may not have much option to chose from. While same kind of components may be offered from various vendors with different footprint. Decision should have been done depending on 
  * Price
  * Footprint
+ * Electrical property
  * Minimum quantity to order and number of quantity you like to have
  
 There are various reliable websites you can search and order your components, like [Digikey](http://www.digikey.com/), [Amazon](http://www.amazon.com/). You may like to order in bunches for common components like pin-headers or sockets, while any particular pricy one should be ordered the amount you need. Sometimes to get specific research components, could be challenging, as they may not be in production or distributor would only agree to supply in gigantic amount. We get little dilemma to find out Micron TLC-NandFlash for small-quantity of 20pcs; whereas distributor don't agree to sell or send even samples, if it is less than 2000 pcs. I like to thank [America II Electronics](http://www.americaii.com) to help us for solving this issue by supplying 20 pcs of TLC-NandFlash. You should prepare complete [_BOM_](Appendix) at this point. 
@@ -78,15 +79,20 @@ As you have already known the system you are building, and have chosen your comp
   **Art**
  * Build it for minimum cost with optimum requirements
  * The art of this is to build it for minimum area.
+ * Start placing with main components, i.e. mostly your traces would run between.
  * If the connectors or headers possess symmetric pin-out, place the main component that would be connected to it symmetric with respect to it.
- * Calculate your trace width for power bus for maximum possible current. The beautiful art is, current cannot escape through the shortest resistive path but divide into all possible path according to their conductance. Its important you know the worst current density of your trace.
- * Put all the info for PCB-designer to review with document layer.
- * Put all the info for System-builder or user to review with silk-screen Layer.
+ * Calculate your trace width for power bus for maximum possible current. The beautiful art is, current cannot escape through the shortest resistive path but divide into all possible path according to their conductance. Its important you know the worst current density of your trace. 
+ * Start with laying-out power and ground trace.
+ * Put all the info for PCB-designer (i.e. you) to review with document layer.
+ * Put all the info for System-builder or PCB-user to review with silk-screen Layer.
 
   **Agony**
+ * Auto-placement and Auto-routing may not do the art of layout. 
+ * PCB-Artist auto-routes failed for highly dense footprints like 'VHDCI'.   
  * Never put Text with metal (when you have option).
  * No point to put silk-screen text beneath the component.
- * Don't skip drawing if you have any keep-out or your components body that are touching PCB in silk-screen and check manually, if it has anything on its way. 
+ * Don't skip drawing ['_keep-out_'](Appendix) e.g. your components body that are touching PCB; and then check manually, if it has anything on its way. PCB Artist don't have the brain yet to check keep-out.
+ * Don't forget to put assembling-holes of your component.   
  
 1. [Placing Order](http://www.4pcb.com/media/basic-design-requirement-order-process.pdf): After you are done with your layout, when place the order by 'order now' button at menu-bar, it will automatically check DRC, LVS and produce gerber.  Always remember LVS, DRC are formal procedure for creating gerber, and definitely help you for debug and make success, but they are not any substitute of your intellectual visualization or depth in knowledge about your circuit.  
 
