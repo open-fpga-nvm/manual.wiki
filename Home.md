@@ -40,10 +40,9 @@ CAMELAB Memory Empirical Data Generator **NVM-CHARADE** is targeting to achieve 
 * [Software Development for Application Host](Parse Writing) 
 
 #[Hardware Setup](Setup)
-* [Apparatus](Setup-Apparatus)
-* [Application](Setup-Application)
-* [Tools](Setup-Tools)
-* [Connection](Setup-Connection)
+* [Apparatus](Setup)
+* [Scheme](Structure)
+* [Connection](Setup)
 * [Test Procedure](NVM Test Result)
 
 #[NVM Test and Result](NVM Test Result) 
