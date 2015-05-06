@@ -1,17 +1,40 @@
 # Hardware Set up
-### Apparatus
-The whole scheme has been evolved with the apparatus of:
-1. FPGA Development Boards
-1. Daughter Board
-1. PC, Accessories and connectors
-### Connection
-	
-For better understanding of the scheme structure please go through System Structure. 
 
-# FPGA and Daughter board
-1. [FPGA: Nexys3](Set up FPGA)
-1. [Daughter board](PCB Design)
-   
+### Apparatus
+The whole scheme has been evolved with the main apparatus of: 
+ 
+1. FPGA Development Boards: Configured for NVM Memory Controller.  
+1. Daughter Board: PCB to Connect NVM with Controller.   
+1. PC: i) For Configuring FPGA ii) Providing Host-Apps for User-interactive-mode.   
+Not to mention, we will also need:
+* Accessories (PC-peripherrals, keyboard, mouse)
+* Connectors (USB, VHDCI etc)
+
+###[Scheme Development](Structure)
+Before we go through hardware set-up & steps, it is advisable we understand the whole scheme first.
+Please go through scheme development page first for better understanding of the scheme.  
+
+**FPGA Based NVM Controller**
+
+The main object of this project is to design a NVM-controller for Emerging NVM, such as: MRAM, Nand-Flash, PCM; that can extract all the characteristics of NVM those determine its performance and quality, and then provide a user-friendly-testablle platform. The whole scheme is developed mainly by designing one universal NVM controller by configuring same FPGA which serve this purpose. Please go thorough next link for detail visualization of this FPGA based memory controller design.  
+* [FPGA Based NVM Controller](FPGA Configuration)
+
+**NVM Daughter Board in PCB**
+Custom Printed Circuit Daughter Boards for proper connection with memory controller have been made for each of NVM type. You may Go thorough next link if you have interest in PCB design or required for your own PCB design.  
+* [NVM Daughter Board in PCB](PCB Design)
+
+**Software Development for Application Host**
+
+* [Software Development for Application Host](Parse Writing) 
+
+
+
+### Set-up and Steps
+ 
+
+
+	
+  
 # Experiment
 1. Button A = reset
 1. Button B = pause
