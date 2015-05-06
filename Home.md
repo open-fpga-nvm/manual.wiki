@@ -34,7 +34,16 @@ CAMELAB Memory Empirical Data Generator **NVM-CHARADE** is targeting to achieve 
 * User interactive mode 
 * Speed-test Mode 
  
+#[Scheme Structure](Structure)
+* [FPGA Based NVM Controller](FPGA Configuration)
+* [NVM Daughter Board in PCB](PCB Design)
+* [Software Development for Application Host](Parse Writing) 
 
-#[How to Setup](Setup)
+#[Hardware Setup](Setup)
+* [Apparatus](Setup-Apparatus)
+* [Application](Setup-Application)
+* [Tools](Setup-Tools)
+* [Connection](Setup-Connection)
+* [Test Procedure](NVM Test Result)
 
-#[System structure](Structure)
+#[NVM Test and Result](NVM Test Result) 
