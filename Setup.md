@@ -5,13 +5,13 @@ The whole scheme has been evolved with the main apparatus of:
  
 1. FPGA Development Boards: Configured for NVM Memory Controller.  
 1. Daughter Board: PCB to Connect NVM with Controller.   
-1. PC: i) For Configuring FPGA ii) Providing Host-Apps for User-interactive-mode.   
+1. PC/Laptop: i) For Configuring FPGA ii) Providing Host-Apps for User-interactive-mode.   
 Not to mention, we will also need:
-* Accessories (PC-peripherrals, keyboard, mouse)
+* Accessories (PC-peripherrals)
 * Connectors (USB, VHDCI etc)
 
 ###[Scheme Development](Structure)
-Before we go through hardware set-up & steps, it is advisable we understand the whole scheme first.
+Before we go through hardware set-up & steps, it is advisable to understand the whole scheme first.
 Please go through scheme development page first for better understanding of the scheme.  
 
 **FPGA Based NVM Controller**
@@ -25,27 +25,25 @@ Custom Printed Circuit Daughter Boards for proper connection with memory control
 * [NVM Daughter Board in PCB](PCB Design)
 
 **Software Development for Application Host**
-.... Under Development 
+.... Under Development .....
+
 * [Software Development for Application Host](Parse Writing) 
 
-
+###Prerequisite
+1. Kernel for required Tools
+1. Download Modelsim
+1. Download ISE
 
 ### Set-up and Steps
 
+1. Power up
 1. FPGA Configuration
-
-2. Test FPGA
-
-3. Connect FPGA with NVM-daughter-board
-
-4. Run Test
-
-5. Collect Data
+1. Test FPGA
+1. Connect FPGA with NVM-daughter-board
+1. Run Test
+1. Collect Data
  
-
-
-	
-  
+ 
 # Experiment
 1. Button A = reset
 1. Button B = pause
