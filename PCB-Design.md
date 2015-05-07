@@ -10,7 +10,7 @@ If you are using same development board and NVM like ours:
  
 You may directly use our [gerber files](https://github.com/lubmn/PCB/blob/master/NANDtlc_daughter_board_op1.fab) and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
 
-##Steps and Procedures
+#Steps and Procedures
 This demonstration is for the PCB-beginners, who have PCB-basics and complete understanding of system-schematic; If you are not a beginner you may like to skip this part and directly --> i) Download PCB tool ii) Select components iii) Produce PCB and iv) Assemble it. The whole design cycle may take as long as couple of weeks or as short as couple of days depending on designer's expert level and manufacturer's turnaround time plus shipping and handling delay.....  
  
 
