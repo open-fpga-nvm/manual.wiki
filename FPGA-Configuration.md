@@ -1,5 +1,16 @@
 _NVM Controller_
 #Objective
+Our specific goal is to design a NVM memory controller with FPGA. In this section we will briefly describe the board we have used, the FPGA with we are implementing this and detail on NVM-controller itself. But first we explain how we come to a point to select FPGA and board.
+
+# NVM Controller required Property:
+1. One single Controller that may control all (at least): MRAM, TLC-Nand, PCM etc.
+1. Number of maximum I/O
+1. Vcc range
+1. Oscillator range
+1. May provide the Maximum current consumption for each NVM
+1. Separate Vdd and Vddq requirement:
+1. 
+
 
 #FPGA Development Board : Nexys-3
 
@@ -39,7 +50,6 @@ Customized Daughter board has been designed depending on the memory type so that
 1. NVM Controller
 1. Memory Hierarchy in Comp-Arch
 1. NVM 
-
 
 
 
