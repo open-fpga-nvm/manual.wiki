@@ -1,4 +1,5 @@
-#NVM Daughter Board
+#PCB
+##NVM Daughter Board
 _Custom Printed Circuit Daughter Board for proper connection with memory controller!_
 
 This short guidance will direct you from selecting the right vendor for PCB to assembling it. In this case, the purpose of our PCB is to connect NVM  to memory controller development board. 
@@ -9,7 +10,7 @@ If you are using same development board and NVM like ours:
  
 You may directly use our [gerber files](https://github.com/lubmn/PCB/blob/master/NANDtlc_daughter_board_op1.fab) and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
 
-#Steps and Procedures
+##Steps and Procedures
 This demonstration is for the PCB-beginners, who have PCB-basics and complete understanding of system-schematic; If you are not a beginner you may like to skip this part and directly --> i) Download PCB tool ii) Select components iii) Produce PCB and iv) Assemble it. The whole design cycle may take as long as couple of weeks or as short as couple of days depending on designer's expert level and manufacturer's turnaround time plus shipping and handling delay.....  
  
 
@@ -99,7 +100,7 @@ As you have already known the system you are building, and have chosen your comp
 ###Assemble
 ...... under development.......
 
-#NVM-PCB FootPrints, Files and Figures
+##NVM-PCB FootPrints, Files and Figures
 * NVM Spec
   + [MRAM](http://www.everspin.com/family/mr2a16a)
   + [TLC-Nand](http://www.micron.com/parts/nand-flash/mass-storage/mt29f64g08ebaaawp?pc={9E356F28-3F5E-4FF7-A8D5-657A26EC58BE})
@@ -118,7 +119,7 @@ As you have already known the system you are building, and have chosen your comp
   + [TLC-Nand](https://github.com/lubmn/pcbpdf/blob/master/tlcNand_VHDCI_conn.png)
   + [PCM]()
   
-#Helpful Tools and Tutorials
+##Helpful Tools and Tutorials
 * PCB Tools
   + [Install PCB Artist](http://www.4pcb.com/free-pcb-layout-software/?gclid=COGniuG9j8UCFQopaQodQUgAnw)
   + [Link to Eagle](http://www.cadsoftusa.com/download-eagle/)
@@ -148,12 +149,12 @@ As you have already known the system you are building, and have chosen your comp
   + [Unit Converters](http://www.4pcb.com/metric-converter.html)
   + [Other](http://daycounter.com/Calculators/)
 
-#PCB Drawing
+##PCB Drawing
   + MRAM![](https://github.com/lubmn/pcbpdf/blob/master/pcb_mram.png)
   + TLC-Nand![](https://github.com/lubmn/pcbpdf/blob/master/pcb_tlcNand.png)
   + PCM![]()
 
-#My Design CONS
+##My Design CONS
 Though the daughter board design meet the purpose, the best design practice may not be followed, as we are far away from critical condition. Still I like to mention it for future improvement:
 
 ###Schematic Cons
