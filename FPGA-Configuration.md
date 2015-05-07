@@ -1,11 +1,11 @@
 #FPGA
 
-_NVM Controller ! ! !_
+##NVM Controller 
+_FPGA Based Hardware Prototype: NVM Controller ! ! !_
 
-##Objective
-Our specific goal is to design a NVM memory controller with FPGA. In this section we will briefly describe the board we have used, the FPGA with we are implementing this and detail on NVM-controller itself. But first we explain how we come to a point to select FPGA and board.
+Our specific goal is to design a NVM controller with FPGA. In this section we will briefly describe the board we have used, the FPGA with we are implementing this and detail on NVM-controller itself. But first we explain how we come to a point to select FPGA and board.
 
-## NVM Controller required Property:
+##NVM Controller required Property:
 
 **System Requirement**: Determined by board and FPGA
 
@@ -27,9 +27,31 @@ Our specific goal is to design a NVM memory controller with FPGA. In this sectio
 1. Number of SRAM
 1. Number of Register
 1. Clock management availability
-1. 
 
 
+#Deal with FPGA
+Before Start with our NVM Controller Design, we will look back into short FPGA basic.
+
+In this part, we will learn to deal with FPGA. This part is for newcomer in FPGA-field. You may like to skip this part if you are previously experienced.
+
+###Pre-requisite
+- Digital Design
+- Hardware Description Language
+
+###Basic Blocks
+
+###FPGA-Synthesis-able Code
+
+###Generic Synthesis Step
+
+#Spartan6
+
+###Features
+
+###Specific Synthesis steps
+
+
+ 
 #FPGA Development Board : Nexys-3
 
 The Nexys3 is a ready-to-use digital circuit development platform based on the Xilinx Spartan-6 LX16 FPGA.  In addition it also have relevant peripherals including 32Mbytes Phase Change nonvolatile memory, a 10/100 Ethernet PHY, 16Mbytes of Cellular RAM, **USB-UART**, USB host port for mice and keyboards, and **high-speed expansion connector**, **4-digit seven-segment display**, **100MHz CMOS oscillator**, **Adept USB port**, power jacks and so on; but only bolded ones are used in our particular case. Nexys-3 board was exploited in order to design the distinct memory controller for the purpose to extract the device characteristic in an optimized efficient way. For more information on nexys3 please visit: http://www.digilentinc.com/Data/Products/NEXYS3/
@@ -40,15 +62,52 @@ Customized Daughter board has been designed depending on the memory type so that
 1. [Schematic](http://www.digilentinc.com/Data/Products/NEXYS3/NEXYS3_sch.pdf)
 2. Configuration with verilog.
 
-#FPGA : SPARTAN-6
-
 #NVM Controller Design
 
-**Blocks**
+###Design Object
 
-**Schematic**
+###Function
+
+###Black Box
+
+###Basic Blocks
+
+###Exploiting Nexys-3: Spartan-6
+
+- UART
+- Clocking
+- Communication
+- Data Storage
+- Spartan-6 --> Nexys-3 I/O Assignment 
+- Configuration
 
 
+##MRAM Controller
+ 
+###Memory Map
+
+###Instruction Set
+
+###Time Control Signal
+
+###Operation Mode
+
+#TLC-Nand Controller
+ 
+###Memory Map
+
+###Instruction Set
+
+###Time Control Signal
+
+###Operation Mode
+
+
+
+
+
+
+- 
 
 #Helpful Tools and Tutorials
 
@@ -57,8 +116,9 @@ Customized Daughter board has been designed depending on the memory type so that
 1. [Install Window-7]()
 1. [Install Modelsim]()
 1. [Install ISE]()
-1. [Add verilog files]()
-
+1. Verilog files
+  -  [MRAM]()
+  -  [TLC_Nand]()
 **Tutorials**
 
 1. [FPGA Basic]()
@@ -68,5 +128,4 @@ Customized Daughter board has been designed depending on the memory type so that
 1. [NVM Controller]()
 1. [Memory Hierarchy in Comp-Arch]()
 1. [NVM]() 
-
 
