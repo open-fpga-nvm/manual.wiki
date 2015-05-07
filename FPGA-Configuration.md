@@ -54,20 +54,19 @@ Customized Daughter board has been designed depending on the memory type so that
 
 ** Download**
 
-1. Install Window-7
-1. Install Modelsim
-1. Install ISE
-1. Add verilog files
+1. [Install Window-7]()
+1. [Install Modelsim]()
+1. [Install ISE]()
+1. [Add verilog files]()
 
 **Tutorials**
 
-1. FPGA Basic
-1. SPARTAN-6
-1. Nexys-3
-1. Verilog
-1. NVM Controller
-1. Memory Hierarchy in Comp-Arch
-1. NVM 
-
+1. [FPGA Basic]()
+1. [SPARTAN-6]()
+1. [Nexys-3]()
+1. [Verilog]()
+1. [NVM Controller]()
+1. [Memory Hierarchy in Comp-Arch]()
+1. [NVM]() 
 
 
