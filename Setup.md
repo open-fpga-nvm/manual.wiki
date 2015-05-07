@@ -32,6 +32,7 @@ Custom Printed Circuit Daughter Boards for proper connection with memory control
 1. Kernel for required Tools: [Window7]()
 1. Download Simulator: [Modelsim]()
 1. Download Synthesize tool: [ISE]()
+1. Hardware Synthesis Language: [Verilog]()
 
 ##Set-up and Steps
 
