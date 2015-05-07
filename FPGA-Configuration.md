@@ -1,14 +1,32 @@
-_NVM Controller_
-#Objective
+#FPGA
+
+_NVM Controller ! ! !_
+
+##Objective
 Our specific goal is to design a NVM memory controller with FPGA. In this section we will briefly describe the board we have used, the FPGA with we are implementing this and detail on NVM-controller itself. But first we explain how we come to a point to select FPGA and board.
 
-# NVM Controller required Property:
+## NVM Controller required Property:
+
+**System Requirement**: Determined by board and FPGA
+
 1. One single Controller that may control all (at least): MRAM, TLC-Nand, PCM etc.
 1. Number of maximum I/O
 1. Vcc range
 1. Oscillator range
+1. Variable system clock requirement
 1. May provide the Maximum current consumption for each NVM
 1. Separate Vdd and Vddq requirement:
+1. I/O speed
+1. I/O Current density
+1. I/O static-shock protection requirement
+1. Flexible Debug Facility
+
+**Controller Design Requirement**: Depends only on FPGA
+
+1. Number of gates need to design this kind of controller
+1. Number of SRAM
+1. Number of Register
+1. Clock management availability
 1. 
 
 
@@ -32,7 +50,7 @@ Customized Daughter board has been designed depending on the memory type so that
 
 
 
-# Tools and Tutorials
+#Helpful Tools and Tutorials
 
 ** Download**
 
@@ -50,7 +68,6 @@ Customized Daughter board has been designed depending on the memory type so that
 1. NVM Controller
 1. Memory Hierarchy in Comp-Arch
 1. NVM 
-
 
 
 
