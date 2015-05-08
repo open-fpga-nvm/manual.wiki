@@ -1,6 +1,9 @@
 Welcome to the open-fpga-nvm wiki! 
 
-#NVM-CHARADE
+To evaluate the impact of the emerging nonvolatile memory technologies in applications or in system structure, the imperative requirement is to obtain the empirical parametric data and its dependencies. This vast inquiry of NVM into a number of materials and technologies requires a characteristic scheme with wide electric range, with flexible parameter regulation and often with packed fan-out control; whereas, as a new technology this information is not fully available in product specification. Researcher spends protracted terms and funds to build this kind of scheme only for each particular test case on specific material, which is not trivial anymore.  Here we have developed, for the first time of our knowledge, a FPGA based hardware prototype in order to characterize various critical parameters of different materials in one single set up.
+
+This wiki is full step by step tour, so that one can easily mimic this to build their own FPGA scheme to characterize NVM. This will also hep in directing any FPGA based IC test and building any FPGA based prototype.
+
 ##Overview
 NVM-CHARADE is a Memory Empirical Data Generator, designed to serve the purpose to collect Empirical Data of new generation memory chip such as Everspin’s MRAM, Numonyx PCM, Micron’s Nand-Flash and so on. This wiki is for a complete navigated guidance, from set up to data-collection. This precedent work is developing under Computer Architecture Memory system LAB (CAMELAB) of Dr. Jung at University of Texas at Dallas to establish a comprehensive scheme to test, characterize and evaluate the emerging memory technologies, which will serve in anticipated research to build model as well as system in order to leverage the advantages of different memory technologies for particular or universal application.
 ##Objective
@@ -39,6 +42,7 @@ CAMELAB Memory Empirical Data Generator **NVM-CHARADE** is targeting to achieve 
 * Platform for NVM research support
 * Academic support in Memory, Memory Hierarchy, Computer Architecture, FPGA, System board design, VLSI-design etc.
 * Academic support in programming language application: C, VHDL, VERILOG etc. 
+* Academic support in Hardware Software co-design.
  
 #[Scheme Structure](Structure)
 * [FPGA Based NVM Controller](FPGA Configuration)
