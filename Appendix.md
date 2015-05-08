@@ -1,4 +1,4 @@
-_This Appendix is attributed for this **Open FPGA Non Volatile Memory** related terms only_
+_This Appendix is attributed for this **Open FPGA** based hardware prototype for **Non Volatile Memory** related terms only_
 ###A
 ###B
 ###C
