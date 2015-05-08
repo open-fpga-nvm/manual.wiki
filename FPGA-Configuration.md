@@ -10,7 +10,7 @@ Our specific goal is to design a NVM controller with FPGA. In this section we wi
 **System Requirement**: Determined by board and FPGA
 
 1. One single Controller that may control all (at least): MRAM, TLC-Nand, PCM etc.
-1. Number of maximum I/O
+1. Number of I/O control signals
 1. Vcc range
 1. Oscillator range
 1. Variable system clock requirement
@@ -82,7 +82,7 @@ Customized Daughter board has been designed depending on the memory type so that
 - Configuration
 
 
-##MRAM Controller
+#MRAM Controller
  
 ###Memory Map
 
@@ -103,12 +103,6 @@ Customized Daughter board has been designed depending on the memory type so that
 ###Operation Mode
 
 
-
-
-
-
-- 
-
 #Helpful Tools and Tutorials
 
 ** Download**
@@ -119,6 +113,7 @@ Customized Daughter board has been designed depending on the memory type so that
 1. Verilog files
   -  [MRAM]()
   -  [TLC_Nand]()
+
 **Tutorials**
 
 1. [FPGA Basic]()
