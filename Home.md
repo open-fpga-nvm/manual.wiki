@@ -44,6 +44,9 @@ CAMELAB Memory Empirical Data Generator **NVM-CHARADE** is targeting to achieve 
 * Academic support in Memory, Memory Hierarchy, Computer Architecture, FPGA, System board design, VLSI-design etc.
 * Academic support in programming language application: C, VHDL, VERILOG etc. 
 * Academic support in Hardware Software co-design.
+* Hardware Support in FPGA
+* Hardware support in PCB 
+ 
  
 #[Scheme Structure](Structure)
 * [FPGA Based NVM Controller](FPGA Configuration)
