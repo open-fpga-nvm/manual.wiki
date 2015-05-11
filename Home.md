@@ -41,22 +41,30 @@ CAMELAB Memory Empirical Data Generator **NVM-CHARADE** is targeting to achieve 
 ## Project Achievement
 * Emerging NVM quality and performance verification
 * Platform for NVM research support
-* Academic support in Memory, Memory Hierarchy, Computer Architecture, FPGA, System board design, VLSI-design etc.
-* Academic support in programming language application: C, VHDL, VERILOG etc. 
-* Academic support in Hardware Software co-design.
+* Academic platform in Memory, Memory Hierarchy, Computer Architecture, FPGA, System board design, VLSI-design etc.
+* Academic platform in programming language application: C, VHDL, VERILOG etc 
+* Academic platform in Hardware Software co-design
 * Hardware Support in FPGA
-* Hardware support in PCB 
+* Hardware Support in PCB
+* Application/Tool Support: PCB-Artist, XIINX-ISE, Modelsim
+* IC Test Support
+* Memory/NVM test Support 
+* Build your own SoC(for future project) 
  
- 
-#[Scheme Structure](Structure)
-* [FPGA Based NVM Controller](FPGA Configuration)
-* [NVM Daughter Board in PCB](PCB Design)
-* [Software Development for Application Host](Parse Writing) 
-
-#[Hardware Setup](Setup)
-* [Apparatus](Setup)
-* [Scheme](Structure)
-* [Set up](Setup)
-* [Test Procedure](NVM Test Result)
-
-#[NVM Test and Result](NVM Test Result) 
+#Table of contents
+* Home
+* [Scheme Structure](Structure)
+ - [FPGA Based NVM Controller](FPGA Configuration)
+ - [NVM Daughter Board in PCB](PCB Design)
+ - [Software Development for Application Host](Parse Writing) 
+* [Hardware Setup](Setup)
+ - [Apparatus](Setup)
+ - [Scheme](Structure)
+ - [Step by Step Set up](Setup)
+ - [Test Procedure](NVM Test Result)
+* [NVM Test and Result](NVM Test Result) 
+* [Contact](Contact)
+* [Disclaimer](Disclaimer)
+* [Tutorial](Tutorial)
+* [Resources](Resources)
+* [Appendix](Appendix)
