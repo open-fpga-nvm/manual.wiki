@@ -105,7 +105,8 @@ Customized Daughter board has been designed depending on the memory type so that
 
 #Helpful Tools and Tutorials
 
-** Download**
+
+**Download**
 
 1. [Install Window-7]()
 1. [Install Modelsim]()
@@ -124,3 +125,21 @@ Customized Daughter board has been designed depending on the memory type so that
 1. [Memory Hierarchy in Comp-Arch]()
 1. [NVM]() 
 
+#Table of contents
+* Home
+* [Scheme Structure](Structure)
+ - [FPGA Based NVM Controller](FPGA Configuration)
+ - [NVM Daughter Board in PCB](PCB Design)
+ - [Software Development for Application Host](Parse Writing) 
+* [Hardware Setup](Setup)
+ - [Apparatus](Setup)
+ - [Scheme](Structure)
+ - [Prerequisite](Setup)
+ - [Step by Step Set up](Setup)
+ - [Test Procedure](NVM Test Result)
+* [NVM Test and Result](NVM Test Result) 
+* [Tutorial](Tutorial)
+* [Resources](Resources)
+* [Appendix](Appendix)
+* [Contact](Contact)
+* [Disclaimer](Disclaimer)
