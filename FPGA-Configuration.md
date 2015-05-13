@@ -38,7 +38,7 @@ Customized Daughter board has been designed depending on the memory type so that
 1. [Schematic](http://www.digilentinc.com/Data/Products/NEXYS3/NEXYS3_sch.pdf)
 2. Configuration with verilog.
 
-#**NVM-Controller** System and FPGA Requirement:
+#NVM-Controller System and FPGA Requirement:
 
 **System Requirement**: Determined by board and FPGA
 
@@ -63,15 +63,13 @@ Customized Daughter board has been designed depending on the memory type so that
 
 
 
-#**NVM Controller** Design with
+#NVM Controller Design with FPGA
 
-###Design Object
+###NVM Controller Design
 
-**Function**
-
-###Black Box
-
-###Basic Blocks
++ Function
++ Black Box
++ Basic Blocks
 
 ###Exploiting Nexys-3:Spartan-6 with ISE
 
@@ -79,17 +77,15 @@ Customized Daughter board has been designed depending on the memory type so that
  - UART
  - Clocking
  - Spartan-6  
-   * Memory controller State M/C
-   * Queue Register
-   * Debug controller 
+    * Memory controller State M/C
+    * Queue Register
+    * Debug controller 
  - Nexys-3 I/O Assignment
 + Configuration with ISE
- - 
 
 ###Verilog Codes
--MRAM
--TLC_NAND
-
+- MRAM
+- TLC_NAND
 
 
 ###MRAM Controller Mapping
