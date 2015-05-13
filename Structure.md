@@ -14,3 +14,23 @@ Custom Printed Circuit Daughter Boards for proper connection with memory control
 .... Under Development .....
 
 * [Software Development for Application Host](Parse Writing) 
+
+
+#Table of contents
+* Home
+* [Scheme Structure](Structure)
+ - [FPGA Based NVM Controller](FPGA Configuration)
+ - [NVM Daughter Board in PCB](PCB Design)
+ - [Software Development for Application Host](Parse Writing) 
+* [Hardware Setup](Setup)
+ - [Apparatus](Setup)
+ - [Scheme](Structure)
+ - [Prerequisite](Setup)
+ - [Step by Step Set up](Setup)
+ - [Test Procedure](NVM Test Result)
+* [NVM Test and Result](NVM Test Result) 
+* [Tutorial](Tutorial)
+* [Resources](Resources)
+* [Appendix](Appendix)
+* [Contact](Contact)
+* [Disclaimer](Disclaimer)
