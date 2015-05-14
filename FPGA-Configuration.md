@@ -4,31 +4,25 @@ _FPGA Based Hardware Prototype: NVM Controller ! ! !_
 
 Our specific goal is to design a NVM controller with FPGA. In this section we will learn to deal with FPGA underlining our goal. Here are the main topics what we are covering in this section:
 - **Deal with FPGA:** Generic description on FPGA and the board is exploited. 
-- **NVM-Controller System and FPGA Requirement:** Briefly description on system requirement analysis for the board we have chosen, hardware design requirement for the specific FPGA that comes with the board. 
-- **NVM-Controller Design with FPGA:** Procedure for configuring FPGA for our design with emphasis on system design and architecture.   
+- **NVM-Controller Requirement:** Briefly description on system requirement analysis for the board we have chosen, hardware design requirement for the specific FPGA that comes with the board. 
+- **NVM-Controller Design:** Procedure for configuring FPGA for our design with emphasis on system design and architecture.   
 
 
 For Hardware-set-up tasks and connection go to the [Hardware Setup](Setup) section, and for evaluation of the system performance go to the [NVM Test and Result](NVM Test Result) section.
 
 
-#Deal with FPGA
-Before Start with our NVM Controller Design, we will look back into short FPGA basic.
+##Deal with FPGA
 
-In this part, we will learn to deal with FPGA. This part is for newcomer in FPGA-field. You may like to skip this part if you are previously experienced.
+Before Start with our NVM Controller Design, we will go through a smart overview on FPGA primitive. In this part, we will get a comprehensive perception on FPGA. This part is for newcomer in FPGA-field. You may like to skip this part if you are previously experienced.
 
-###Pre-requisite
-- Digital Design
-- Hardware Description Language
-
-###Basic Blocks
-
-###FPGA-Synthesis-able Code
-
-###Generic Synthesis Step
-
-###Spartan6
-
-###FPGA Development Board : Nexys-3
++ **Pre-requisite**
+  - Digital Design
+  - Hardware Description Language
++ **Basic Blocks**
++ **FPGA-Synthesisable Code**
++ **Generic Synthesis Step**
++ **Spartan6**
++ **FPGA Development Board : Nexys-3**
 
 The Nexys3 is a ready-to-use digital circuit development platform based on the Xilinx Spartan-6 LX16 FPGA.  In addition it also have relevant peripherals including 32Mbytes Phase Change nonvolatile memory, a 10/100 Ethernet PHY, 16Mbytes of Cellular RAM, **USB-UART**, USB host port for mice and keyboards, and **high-speed expansion connector**, **4-digit seven-segment display**, **100MHz CMOS oscillator**, **Adept USB port**, power jacks and so on; but only bolded ones are used in our particular case. Nexys-3 board was exploited in order to design the distinct memory controller for the purpose to extract the device characteristic in an optimized efficient way. For more information on nexys3 please visit: http://www.digilentinc.com/Data/Products/NEXYS3/
 A General purpose Computer with keyboard, mouse and monitor is used for user application to serve the purpose of both configuring FPGA and for providing the test instruction for the memory device under test and also collecting all the DUT characteristic data to save into it. A total customized host application has been build into it so that the programmable directed data can be collected depending on the DUT type and test category.
@@ -36,57 +30,56 @@ Customized Daughter board has been designed depending on the memory type so that
 
 1. [Manual](http://www.digilentinc.com/Data/Products/NEXYS3/Nexys3_rm_V2.pdf)
 1. [Schematic](http://www.digilentinc.com/Data/Products/NEXYS3/NEXYS3_sch.pdf)
-2. Configuration with verilog.
 
-#NVM-Controller System and FPGA Requirement:
+
+##NVM-Controller System and FPGA Requirement:
+
+To decide on FPGA and the board have to be done according to the design/system requirement cost effectively.
 
 **System Requirement**: Determined by board and FPGA
 
 1. One single Controller that may control all (at least): MRAM, TLC-Nand, PCM etc.
-1. Number of I/O control signals
-1. Vcc range
-1. Oscillator range
-1. Variable system clock requirement
-1. May provide the Maximum current consumption for each NVM
-1. Separate Vdd and Vddq requirement:
-1. I/O speed
-1. I/O Current density
-1. I/O static-shock protection requirement
-1. Flexible Debug Facility
+1. Number of I/O control signals = 40
+1. Vcc range 1.5V-->3.3V
+1. Oscillator range 500M
+1. Variable system clock requirement: May be
+1. May provide the Maximum current consumption from board = ~300mA
+1. Separate Vdd and Vddq requirement: May be
+1. I/O speed ~500MHz
+1. I/O Current density not significant
+1. I/O static-shock protection requirement: no
+1. Flexible Debug Facility: should
 
 **Controller Design Requirement**: Depends only on FPGA
 
-1. Number of gates need to design this kind of controller
-1. Number of SRAM
-1. Number of Register
-1. Clock management availability
+1. Number of gates need to design this kind of controller ~10K
+1. Number of SRAM ~1K
+1. Number of Register ~1K
+1. Clock management availability: Required 
+
+______________________________________________________________________________________________
+
+______________________________________________________________________________________________
 
 
+#NVM Controller Design
 
-#NVM Controller Design with FPGA
+##**Design Primitive**
 
-###NVM Controller Design
+   - **Function**
+   - **Black Box**
+   - **Basic Blocks**
 
-+ Function
-+ Black Box
-+ Basic Blocks
-
-###Exploiting Nexys-3:Spartan-6 with ISE
-
-+ System Design with Nexys-3
- - UART
- - Clocking
- - Spartan-6  
-    * Memory controller State M/C
-    * Queue Register
-    * Debug controller 
- - Nexys-3 I/O Assignment
-+ Configuration with ISE
-
-###Verilog Codes
-- MRAM
-- TLC_NAND
-
+##**Board Deployment**
+   
+   - **UART**
+   - **Clocking**
+   - **Spartan-6**  
+      * Memory controller State M/C
+      * Queue Register
+      * Debug controller 
+   - **I/O Assignment**
+   - **Auxiliaries**
 
 ###MRAM Controller Mapping
  
@@ -105,8 +98,13 @@ Customized Daughter board has been designed depending on the memory type so that
 - Source Code
 
 
-#Helpful Tools and Tutorials
+###**Configuration with ISE**
 
+______________________________________________________________________________________________
+
+______________________________________________________________________________________________
+
+#Helpful Tools and Tutorials
 
 **Download**
 
@@ -128,7 +126,7 @@ Customized Daughter board has been designed depending on the memory type so that
 
 
 #Table of contents
-* Home
+* [Home](Home)
 * [Scheme Structure](Structure)
  - [FPGA Based NVM Controller](FPGA Configuration)
  - [NVM Daughter Board in PCB](PCB Design)
