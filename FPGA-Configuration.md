@@ -52,9 +52,9 @@ To decide on FPGA and the board have to be done according to the design/system r
 
 **Controller Design Requirement**: Depends only on FPGA
 
-1. Number of gates need to design this kind of controller ~10K
-1. Number of SRAM ~1K
-1. Number of Register ~1K
+1. Number of gates need to design this kind of controller ~5K
+1. Number of SRAM ~2K
+1. Number of Register ~2K
 1. Clock management availability: Required 
 
 ______________________________________________________________________________________________
@@ -99,6 +99,10 @@ ________________________________________________________________________________
 
 
 ###**Configuration with ISE**
+- ISE OS requirement: windows7, Linux. [(Problems with Windows8)](http://www.eevblog.com/forum/microcontrollers/guide-getting-xilinx-ise-to-work-with-windows-8-64-bit/msg479087/?PHPSESSID=d60f5ba67c76d757fe50e0f103c42e27#msg479087), [(Problems with Window-server)]().
+- Start Project: Open ISE-->
+
+
 
 ______________________________________________________________________________________________
 
