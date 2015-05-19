@@ -16,14 +16,14 @@ This demonstration is for the PCB-beginners, who have PCB-basics and complete un
 
 For beginners like me I got to go through following questions, procedures, steps and have learnt from my own mistake.  
 
-###Why we need PCB 
+###1. Why we need PCB 
 Well, our purpose is simply to connect the NVM to the controller, simple breadboard could serve the purpose. And you may use breadboard or universal board, but it will make the connections, debug process complex and harden more with number of I/O's and density of the pin. For example, think about you are connecting 8 MR2A16A MRAMs, which means 8x40=320 I/O's. In our case, we are using VHDCI and SATA connectors which is almost impossible to connect in regular breadboard, whereas PCB has made our life simpler and easier. 
  
-###PCB Manufacturer to choose
+###2. PCB Manufacturer to choose
 In case you are not making your own PCB, you should decide on the PCB manufacturing company. Here I consider four main 'P's i) Precision, ii) Pace, ii) Pricing and iii)Production Delay. For example, we are using VHDCI connectors of 0.8 mm pitch, our circuit may run at 500 MHz, therefore who can serve these with minimum pricing and considerable turnaround time. As a beginner I also wanted to work with a company who can provide high level of customer support with quick response. We go with [Advance Circuits](http://www.4pcb.com), I recommend them for their unbroken assistance; and guess what, we have 1p0 success. One more thing I like to mention, if you like to get rid of shipping and handling cost, you may like to find some company in town. And I would like to try to manufacture it our own, and will give you update later on if we get success.
 
 
-###Choose the right PCB Tools
+###3. Choose the right PCB Tools
 For chosing PCB tools you may look for 
   
  * Required PCB laout-precision and speed compatibility 
@@ -40,7 +40,7 @@ For chosing PCB tools you may look for
 The most popular today's PCB layout tools are Cadence Allegro, Mentor Graphics Pads,  Altium designer, Eagle etc. While only Eagle is Mac-compitible; only Allegro is guarantied for design of 10GHz range. Each may have its own unique advantages and limitations. But all of them are kind of pricy for a student like me. Though they are advanced enough to design any kind of board, it doesn’t mean you should chose that for a beginner project. Choosing the right tool for the layout should be decided at the very beginning. I got to chose PCB-Artist the one offered by the same vendor we have chosen ['Advance Circuits'](http://www.4pcb.com) in order to make order placement straight-forward and this do meet all our criteria like precision and speed. And top of everything it is free.
 
 
-###Select Components
+###4. Select Components
 Before designing the PCB you have to decide on your components, because that's the particular footprint You will be drawing. Some are pretty specific you may not have much option to chose from. While same kind of components may be offered from various vendors with different footprint. Decision should have been done depending on 
  * Price
  * Footprint
@@ -56,7 +56,7 @@ In our case, for each TLC-NandFlash PCB we required
  * Bunches of pin headers (>50 counts) for alternate line option and debug/probing.   
 We also used [VHDCI cable connector](https://www.digilentinc.com/Products/Catalog.cfm?NavPath=2,393&Cat=3#VHDCI-M2M-CABLE) (male to male type, as both of our development board and PCB has male type VHDCI), and [header-jumper](http://www.amazon.com/2-54mm-Standard-Circuit-Shunts-Jumper/dp/B00HR8DGZO) for line selection.
   
-###Produce PCB
+#5. Produce PCB
 As you have already known the system you are building, and have chosen your components, now you are ready to layout the PCB. For successful PCB production and avoiding trial and error repetition, if you are building the system for the first time, either you should develop your system and test it using breadboard, or build and test it with schematic. All the renowned PCB tools offer schematic along with it but not testability. You may use Verilog-A/VHDL-AMS to perform any system level testing, incase you are building a complicated, zero tolerance and 1st part success; but that is an another story and has not been followed here, as ours is a simple straightforward case. We have tested partly with breadboard and layout ours using PCB Artist. As an advanced designer, you may directly layout your PCB without component and schematic, still here I am including the steps I have followed (but not detail procedure of PCB-artist-tool: go through PCB-artist-help wizard for that) which is kind of typical and some additional tips those were taken in account to:
 
 1. [Know your tools](http://www.4pcb.com/pcb-software-tips-tools.html): If you are a first time PCB designer you go through PCB artist's [video tutorial](http://www.4pcb.com/pcb-software-tips-tools.html). You should be familiar with the file-structure, location, hot keys, terms, rules, co-ordinate-system, grids etc. you may like to go through once 'PCB-Artist Help->Contents', when you open PCB-Artist first. 
