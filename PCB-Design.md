@@ -8,7 +8,7 @@ If you are using same development board and NVM like ours:
 * Nexys-3 FPGA development board to build the memory controller and its VHDCI expansion for connecting NVM  
 * [MRAM-MR2A16A](http://www.everspin.com/family/mr2a16a), TLC-NandFlash-MT29F64G08EBAA as for NVM
  
-You may directly use our [gerber files](https://github.com/lubmn/PCB/blob/master/NANDtlc_daughter_board_op1.fab) and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
+You may directly use our [gerber files](https://github.com/lubmn/PCB/tree/master/design) and components for PCB order and assembly. And when you do so, it is assumed that you have clear understanding about purpose and type of each I/O, PCB Layout, components etc. Either-way steps and procedures are common.  
 
 #Steps and Procedures
 This demonstration is for the PCB-beginners, who have PCB-basics and complete understanding of system-schematic; If you are not a beginner you may like to skip this part and directly --> i) Download PCB tool ii) Select components iii) Produce PCB and iv) Assemble it. The whole design cycle may take as long as couple of weeks or as short as couple of days depending on designer's expert level and manufacturer's turnaround time plus shipping and handling delay.....  
@@ -111,12 +111,12 @@ As you have already known the system you are building, and have chosen your comp
   + [VHDCI Connectors](http://www.molex.com/pdm_docs/sd/714300008_sd.pdf)
   + [SATA Connectors](http://www.molex.com/pdm_docs/sd/877030001_sd.pdf)
 * Gerber Files
-  + [MRAM](https://github.com/lubmn/PCB)
-  + [TLC-Nand](https://github.com/lubmn/PCB/blob/master/NANDtlc_daughter_board_op1.fab)
+  + [MRAM](https://github.com/lubmn/PCB/tree/master/design)
+  + [TLC-Nand](https://github.com/lubmn/PCB/tree/master/design)
   + [PCM]()
 * NVM : FPGA-board-VHDCI connection
-  + [MRAM](https://github.com/lubmn/pcbpdf/blob/master/MRAM_VHDCI_conn.png)
-  + [TLC-Nand](https://github.com/lubmn/pcbpdf/blob/master/tlcNand_VHDCI_conn.png)
+  + [MRAM](https://github.com/lubmn/PCB/blob/master/pic/MRAM_VHDCI_conn.png)
+  + [TLC-Nand](hhttps://github.com/lubmn/PCB/blob/master/pic/tlcNand_VHDCI_conn.png)
   + [PCM]()
   
 ##Helpful Tools and Tutorials
@@ -155,8 +155,8 @@ As you have already known the system you are building, and have chosen your comp
  
 
 ##PCB Drawing
-  + MRAM![](https://github.com/lubmn/pcbpdf/blob/master/pcb_mram.png)
-  + TLC-Nand![](https://github.com/lubmn/pcbpdf/blob/master/pcb_tlcNand.png)
+  + MRAM![](https://github.com/lubmn/PCB/blob/master/pic/pcb_mram.png)
+  + TLC-Nand![](https://github.com/lubmn/PCB/blob/master/pic/pcb_tlcNand.png)
   + PCM![]()
 
 ##My Design CONS
