@@ -5,6 +5,8 @@ To evaluate the impact of the emerging nonvolatile memory technologies in applic
 
 This wiki is full step by step tour, so that one can easily mimic this to build their own FPGA scheme, as a memory-controller either to characterize NVM or build any new NVM-system. This will also help in directing many FPGA based IC test and building any FPGA based prototype.
 
+If you feel that **Open-FPGA-NVM** is supportive to your own work, please refer our (NVM-FPGA)[] paper. 
+
 ##Overview
 Open-FPGA-NVM is a FPGA based hardware prototype as a NVM controller, designed to serve the purpose to collect Empirical Data of new generation memory chip such as Everspin’s MRAM, Numonyx PCM, Micron’s Nand-Flash and so on. This wiki is for a complete navigated guidance, from set up to data-collection. This precedent work is developing under Computer Architecture Memory system LAB (CAMELAB) of Dr. Jung at University of Texas at Dallas to establish a comprehensive scheme to test, characterize and evaluate the emerging memory technologies, which will serve in anticipated research to build model as well as system in order to leverage the advantages of different memory technologies for particular or universal application.
 ##Objective
@@ -35,8 +37,8 @@ CAMELAB Memory Empirical Data Generator **NVM-CHARADE** is targeting to achieve 
 1. Auto power measurement
 1. Operable in two practical mode
 
-* User interactive mode 
-* Speed-test Mode 
+  * User interactive mode 
+  * Speed-test Mode 
 
 ## Project Achievement
 * Emerging NVM quality and performance verification
