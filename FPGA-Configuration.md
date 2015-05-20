@@ -32,7 +32,7 @@ Customized Daughter board has been designed depending on the memory type so that
 1. [Schematic](http://www.digilentinc.com/Data/Products/NEXYS3/NEXYS3_sch.pdf)
 
 
-##NVM-Controller System and FPGA Requirement:
+##NVM-Controller Requirement:
 
 To decide on FPGA and the board have to be done according to the design/system requirement cost effectively.
 
@@ -72,6 +72,7 @@ ________________________________________________________________________________
 
 ##**Board Deployment**
    
+   - **Power Up**
    - **UART**
    - **Clocking**
    - **Spartan-6**  
@@ -79,7 +80,7 @@ ________________________________________________________________________________
       * Queue Register
       * Debug controller 
    - **I/O Assignment**
-   - **Auxiliaries**
+   - **Debug Auxiliaries**
 
 ###MRAM Controller Mapping
  
@@ -99,9 +100,16 @@ ________________________________________________________________________________
 
 
 ###**Configuration with ISE**
-- ISE OS requirement: windows7, Linux. [(Problems with Windows8)](http://www.eevblog.com/forum/microcontrollers/guide-getting-xilinx-ise-to-work-with-windows-8-64-bit/msg479087/?PHPSESSID=d60f5ba67c76d757fe50e0f103c42e27#msg479087), [(Problems with Window-server)]().
-- Start Project: Open ISE-->
+- **ISE OS requirement:** windows7, Linux. [(Problems with Windows8)](http://www.eevblog.com/forum/microcontrollers/guide-getting-xilinx-ise-to-work-with-windows-8-64-bit/msg479087/?PHPSESSID=d60f5ba67c76d757fe50e0f103c42e27#msg479087), [(Problems with Window-server)]().
+- **Download ISE:**[(Download ISE)]
+- **Open ISE:** 
 
+  + Start Project
+  + Add Source code
+  + I/O implementation
+  + Generate Programming File
+  + Configure Target Device
+  + Analyze Design
 
 
 ______________________________________________________________________________________________
