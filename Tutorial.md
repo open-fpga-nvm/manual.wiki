@@ -7,3 +7,9 @@ _Tutorial (Under development)       !      !   !  ! !!_
 ##FPGA
 ##Development Board 
 ##XILINX_ISE
+_____________________________________
+_____________________________________
+
+#'0' to 'Z': make it EZ
+##(All about NandFlash)[NandFlash]
+##(All about MRAM)[MRAM]
