@@ -11,5 +11,5 @@ _____________________________________
 _____________________________________
 
 #'0' to 'Z': make it EZ
-##(All about NandFlash)[NandFlash]
-##(All about MRAM)[MRAM]
+##[All about NandFlash](NandFlash)
+##[All about MRAM](MRAM)
