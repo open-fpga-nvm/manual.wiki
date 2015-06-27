@@ -1,5 +1,5 @@
-#Open-FPGA-NVM
-Welcome to the open-fpga-nvm wiki! 
+#Open-FPGA-NVM: ##
+
 
 To evaluate the impact of the emerging nonvolatile memory technologies in applications or in system structure, the imperative requirement is to obtain the empirical parametric data and its dependencies. This vast inquiry of NVM into a number of materials and technologies requires a characteristic scheme with wide electric range, with flexible parameter regulation and often with packed fan-out control; whereas, as a new technology this information is not fully available in product specification. Researcher spends protracted terms and funds to build this kind of scheme only for each particular test case on specific material, which is not trivial anymore.  Here we have developed, for the first time of our knowledge, a FPGA based hardware prototype in order to characterize various critical parameters of different materials in one single set up.
 
@@ -53,21 +53,4 @@ CAMELAB Memory Empirical Data Generator **NVM-CHARADE** is targeting to achieve 
 * Memory/NVM test Support 
 * Build your own SoC(for future project) 
  
-#Table of contents
-* Home
-* [Scheme Structure](Structure)
- - [FPGA Based NVM Controller](FPGA Configuration)
- - [NVM Daughter Board in PCB](PCB Design)
- - [Software Development for Application Host](Parse Writing) 
-* [Hardware Setup](Setup)
- - [Apparatus](Setup)
- - [Scheme](Structure)
- - [Prerequisite](Setup)
- - [Step by Step Set up](Setup)
- - [Test Procedure](NVM Test Result)
-* [NVM Test and Result](NVM Test Result) 
-* [Tutorial](Tutorial)
-* [Resources](Resources)
-* [Appendix](Appendix)
-* [Contact](Contact)
-* [Disclaimer](Disclaimer)
+
