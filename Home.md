@@ -1,6 +1,6 @@
 #Open-NVM: 
-##Open-Sourced FPGA-based Controller for Empirical Characterization of real NVM products
 
+In recent years, multiple non-volatile memory (NVM) technologies have demonstrated great potential in resolving the critical challenges of modern memory systems, namely density, latency, and power. Since these state-of-the-art NVMs offer high storage capacity and reasonable performance with low power, extensive research is being carried out to fit in the NVMs into the different layers of the existing memory hierarchy. However, identifying the right place to introduce NVMs in the memory hierarchy is a non-trivial task that requires significant optimization of the memory system’s configuration, which in turn depends on many different types of design parameters such as NVM cell design, memory management policy, interface layout and the fabrication process.
 
 Accurate characterization of real device samples is
 essential for understanding the true potential of the emerging
