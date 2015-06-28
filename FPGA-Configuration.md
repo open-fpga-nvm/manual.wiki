@@ -1,28 +1,9 @@
 #FPGA Configuration
 
+**@Gieseo: please complete the incomplete sections or remove them as per your judgemnt
 
 
-Our specific goal is to design a NVM controller with FPGA. In this section we will learn to deal with FPGA underlining our goal. Here are the main topics what we are covering in this section:
-- **Deal with FPGA:** Generic description on FPGA and the board is exploited. 
-- **NVM-Controller Requirement:** Briefly description on system requirement analysis for the board we have chosen, hardware design requirement for the specific FPGA that comes with the board. 
-- **NVM-Controller Design:** Procedure for configuring FPGA for our design with emphasis on system design and architecture.   
-
-
-For Hardware-set-up tasks and connection go to the [Hardware Setup](Setup) section, and for evaluation of the system performance go to the [NVM Test and Result](NVM Test Result) section.
-
-
-##Deal with FPGA
-
-Before Start with our NVM Controller Design, we will go through a smart overview on FPGA primitive. In this part, we will get a comprehensive perception on FPGA. This part is for newcomer in FPGA-field. You may like to skip this part if you are previously experienced.
-
-+ **Pre-requisite**
-  - Digital Design
-  - Hardware Description Language
-+ **Basic Blocks**
-+ **FPGA-Synthesisable Code**
-+ **Generic Synthesis Step**
-+ **Spartan6**
-+ **FPGA Development Board : Nexys-3**
+##FPGA Development Board : Nexys-3
 
 The Nexys3 is a ready-to-use digital circuit development platform based on the Xilinx Spartan-6 LX16 FPGA.  In addition it also have relevant peripherals including 32Mbytes Phase Change nonvolatile memory, a 10/100 Ethernet PHY, 16Mbytes of Cellular RAM, **USB-UART**, USB host port for mice and keyboards, and **high-speed expansion connector**, **4-digit seven-segment display**, **100MHz CMOS oscillator**, **Adept USB port**, power jacks and so on; but only bolded ones are used in our particular case. Nexys-3 board was exploited in order to design the distinct memory controller for the purpose to extract the device characteristic in an optimized efficient way. For more information on nexys3 please visit: http://www.digilentinc.com/Data/Products/NEXYS3/
 A General purpose Computer with keyboard, mouse and monitor is used for user application to serve the purpose of both configuring FPGA and for providing the test instruction for the memory device under test and also collecting all the DUT characteristic data to save into it. A total customized host application has been build into it so that the programmable directed data can be collected depending on the DUT type and test category.
@@ -136,22 +117,4 @@ ________________________________________________________________________________
 1. [Nexys-3](http://www.digilentinc.com/Products/Detail.cfm?NavPath=2,400,897&Prod=NEXYS3&CFID=10336466&CFTOKEN=3e92e68541112146-1076C0E1-5056-0201-02AC30B00D2F84F6)
 1. [Using ISE ]()
 
-
-#Table of contents
-* [Home](Home)
-* [Scheme Structure](Structure)
- - [FPGA Based NVM Controller](FPGA Configuration)
- - [NVM Daughter Board in PCB](PCB Design)
- - [Software Development for Application Host](Parse Writing) 
-*  [Hardware Setup](Setup)
- - [Apparatus](Setup)
- - [Scheme](Structure)
- - [Prerequisite](Setup)
- - [Step by Step Set up](Setup)
- - [Test Procedure](NVM Test Result)
-* [NVM Test and Result](NVM Test Result) 
-* [Tutorial](Tutorial)
-* [Resources](Resources)
-* [Appendix](Appendix)
-* [Contact](Contact)
-* [Disclaimer](Disclaimer)
+For Hardware-set-up tasks and connection go to the [Hardware Setup](Setup) section, and for evaluation of the system performance go to the [NVM Test and Result](NVM Test Result) section.
