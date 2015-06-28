@@ -17,31 +17,13 @@ This open scheme has been developed to generate exhaustive, empirical data of em
 
 
 ##Overview
-Our Open-NVM platform is required to execute different
-categories of memory request and diverse workloads, while
-it needs to accommodate various types of NVM devices
-as well. However, once the logic gates are designed and
-implemented, it is challenging to update their logic blocks to
-cover a wide spectrum of such execution conditions. To address
-this, we separate the FPGA logic into three major different
-modules as shown in Figure 6 : i) communication module, ii)
-operation manager, and iii) memory controller. Specifically,
-the communication module is responsible for receiving the
-commands and reporting the results through the protocol we
-defined, and the operation manager composes specific NVM
-requests based on the commands requested by the host and
-forward it to the underlying memory controller. The memory
-controller then generates specific signal for different types
-of NVM devices. This logic design ours allows us to not
-only cover diverse NVM memory products but also flexibly
-control a broad range of memory workloads, as the NVM
-operations and access patterns can be simply composed and
-requested from the host (without any FPGA modification).
-Lastly, we built a customized printed circuit board (PCB) that
-connects the FGPA and the real NVM device through a veryhigh-density cable interconnect (VHDCI) and can select power
-sources for measuring NVM device power consumption. In this
-PCB design, we also expose all test pins connected to external
-logic analyzer, and can connect different types of chip sockets.
+Our Open-NVM platform is required to execute different categories of memory request and diverse workloads, while
+it needs to accommodate various types of NVM devices as well. However, once the logic gates are designed and
+implemented, it is challenging to update their logic blocks to cover a wide spectrum of such execution conditions. To address this, we separate the FPGA logic into three major different modules as shown in Figure 6 : i) communication module, ii) operation manager, and iii) memory controller. 
+
+**figure 6**
+
+Specifically, the communication module is responsible for receiving the commands and reporting the results through the protocol we defined, and the operation manager composes specific NVM requests based on the commands requested by the host and forward it to the underlying memory controller. The memory controller then generates specific signal for different types of NVM devices. This logic design ours allows us to not only cover diverse NVM memory products but also flexibly control a broad range of memory workloads, as the NVM operations and access patterns can be simply composed and requested from the host (without any FPGA modification). Lastly, we built a customized printed circuit board (PCB) that connects the FGPA and the real NVM device through a veryhigh-density cable interconnect (VHDCI) and can select power sources for measuring NVM device power consumption. In this PCB design, we also expose all test pins connected to external logic analyzer, and can connect different types of chip sockets.
 
 
      
