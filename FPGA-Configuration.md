@@ -1,6 +1,6 @@
-#FPGA
+#FPGA Configuration
 
-_FPGA Based Hardware Prototype: NVM Controller ! ! !_
+
 
 Our specific goal is to design a NVM controller with FPGA. In this section we will learn to deal with FPGA underlining our goal. Here are the main topics what we are covering in this section:
 - **Deal with FPGA:** Generic description on FPGA and the board is exploited. 
