@@ -1,3 +1,5 @@
+
+***
 #Open-NVM: 
 
 In recent years, multiple non-volatile memory (NVM) technologies have demonstrated great potential in resolving the critical challenges of modern memory systems, namely density, latency, and power. Since these state-of-the-art NVMs offer high storage capacity and reasonable performance with low power, extensive research is being carried out to fit in the NVMs into the different layers of the existing memory hierarchy. 
@@ -17,8 +19,31 @@ This open scheme has been developed to generate exhaustive, empirical data of em
 
 
 ##Overview
-Open-FPGA-NVM is a FPGA based hardware prototype as a NVM controller, designed to serve the purpose to collect Empirical Data of new generation memory chip such as Everspin’s MRAM, Numonyx PCM, Micron’s Nand-Flash and so on. This wiki is for a complete navigated guidance, from set up to data-collection. This precedent work is developing under Computer Architecture Memory system LAB (CAMELAB) of Dr. Jung at University of Texas at Dallas to establish a comprehensive scheme to test, characterize and evaluate the emerging memory technologies, which will serve in anticipated research to build model as well as system in order to leverage the advantages of different memory technologies for particular or universal application.
-
+Our Open-NVM platform is required to execute different
+categories of memory request and diverse workloads, while
+it needs to accommodate various types of NVM devices
+as well. However, once the logic gates are designed and
+implemented, it is challenging to update their logic blocks to
+cover a wide spectrum of such execution conditions. To address
+this, we separate the FPGA logic into three major different
+modules as shown in Figure 6 : i) communication module, ii)
+operation manager, and iii) memory controller. Specifically,
+the communication module is responsible for receiving the
+commands and reporting the results through the protocol we
+defined, and the operation manager composes specific NVM
+requests based on the commands requested by the host and
+forward it to the underlying memory controller. The memory
+controller then generates specific signal for different types
+of NVM devices. This logic design ours allows us to not
+only cover diverse NVM memory products but also flexibly
+control a broad range of memory workloads, as the NVM
+operations and access patterns can be simply composed and
+requested from the host (without any FPGA modification).
+Lastly, we built a customized printed circuit board (PCB) that
+connects the FGPA and the real NVM device through a veryhigh-density cable interconnect (VHDCI) and can select power
+sources for measuring NVM device power consumption. In this
+PCB design, we also expose all test pins connected to external
+logic analyzer, and can connect different types of chip sockets.
 
 
      
@@ -38,7 +63,7 @@ Open-FPGA-NVM is a FPGA based hardware prototype as a NVM controller, designed t
 1. Operable in two practical modes: 
 
   1. User interactive mode 
-  1.  Speed-test Mode 
+  1. Speed-test Mode 
 
  
 This wiki is full step by step tour, so that one can easily mimic this to build their own FPGA scheme, as a memory-controller either to characterize NVM or build any new NVM-system. This will also help in directing many FPGA based IC test and building any FPGA based prototype.
