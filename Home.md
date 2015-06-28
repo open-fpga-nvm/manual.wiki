@@ -1,11 +1,26 @@
-#Open-FPGA-NVM: ##
+#Open-NVM: 
+##Open-Sourced FPGA-based Controller for Empirical Characterization of real NVM products
 
 
-To evaluate the impact of the emerging nonvolatile memory technologies in applications or in system structure, the imperative requirement is to obtain the empirical parametric data and its dependencies. This vast inquiry of NVM into a number of materials and technologies requires a characteristic scheme with wide electric range, with flexible parameter regulation and often with packed fan-out control; whereas, as a new technology this information is not fully available in product specification. Researcher spends protracted terms and funds to build this kind of scheme only for each particular test case on specific material, which is not trivial anymore.  Here we have developed, for the first time of our knowledge, a FPGA based hardware prototype in order to characterize various critical parameters of different materials in one single set up.
+Accurate characterization of real device samples is
+essential for understanding the true potential of the emerging
+non-volatile memories (NVMs), and identifying their optimal
+placement in the memory hierarchy. Even though, NVM devices are now available from different manufacturers, lack of
+appropriate NVM controller and evaluation platform in the
+public domain is the main challenge in extracting empirical data
+from these real devices. In this paper, we present OpenNVM,
+an open-sourced, highly configurable FPGA based evaluation
+and characterization platform for various NVM technologies.
+Through our OpenNVM, this work reveals important low-level
+NVM characteristics, including i) static and dynamic latency
+disparity, ii) error rate variation, iii) power consumption behavior,
+vi) correlationship between frequency and NVM operational
+current. In addition, we also examine state-of-the-art write-oncememory (WOM) codes on real NVM device and study diverse
+system-level performance impact based on our findings. All FPGA
+source code and detailed information of our hardware design will
+also be available to be downloaded for free.
 
-This wiki is full step by step tour, so that one can easily mimic this to build their own FPGA scheme, as a memory-controller either to characterize NVM or build any new NVM-system. This will also help in directing many FPGA based IC test and building any FPGA based prototype.
 
-If you feel that **Open-FPGA-NVM** is supportive to your own work, please refer our [NVM-FPGA]() paper. 
 
 ##Overview
 Open-FPGA-NVM is a FPGA based hardware prototype as a NVM controller, designed to serve the purpose to collect Empirical Data of new generation memory chip such as Everspin’s MRAM, Numonyx PCM, Micron’s Nand-Flash and so on. This wiki is for a complete navigated guidance, from set up to data-collection. This precedent work is developing under Computer Architecture Memory system LAB (CAMELAB) of Dr. Jung at University of Texas at Dallas to establish a comprehensive scheme to test, characterize and evaluate the emerging memory technologies, which will serve in anticipated research to build model as well as system in order to leverage the advantages of different memory technologies for particular or universal application.
@@ -53,4 +68,6 @@ CAMELAB Memory Empirical Data Generator **NVM-CHARADE** is targeting to achieve 
 * Memory/NVM test Support 
 * Build your own SoC(for future project) 
  
+This wiki is full step by step tour, so that one can easily mimic this to build their own FPGA scheme, as a memory-controller either to characterize NVM or build any new NVM-system. This will also help in directing many FPGA based IC test and building any FPGA based prototype.
 
+If you feel that **Open-FPGA-NVM** is supportive to your own work, please refer our [NVM-FPGA]() paper. 
