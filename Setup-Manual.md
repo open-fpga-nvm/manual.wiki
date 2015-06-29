@@ -1,5 +1,3 @@
-# Setup Manual
-
 **@Gieseo: This section should include the step by step guideline instructing interested user how to recreate the Open-NVM platform.**
 
 
