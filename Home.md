@@ -27,19 +27,14 @@ Specifically, the communication module is responsible for receiving the commands
      
 
 ## Key Features: 
-* MRAM, PCM and Nand-flash-TLC Characterization
-* Option to test access speed, non-volatility, standby or active power, retention time and endurance.
-1. Synchronous, single, burst or chunk DUT access with adjustable read or write latency @ 500MHz clock speed.
-1. Able to Process 40 high speed I/O control to the DUT
-1. 2nS precision in timing measurement
-1. 10 mW on 1ms time elapse precision in power measurement
-1. Full access to Memory-DUT, 100% place and pattern checkable 
-1. Auto characteristic plot extraction according to user’s instruction
-1. Hardware Prototype: Configurable controller design in Verilog HDL, easily reconfigurable for system level analysis or mimic any issues
-1. Auto Latency detection
-1. Auto power measurement
-1. Operable in two practical modes: 
-
+* Support for evaluating a wide range of NVM products (MRAM, and NAND Flash at present)
+* Broad spectrum of characterization parameters - access speed, non-volatility, standby and active power, and endurance.
+* Synchronous, single, burst or chunk DUT access with adjustable read or write latency @ 500MHz clock speed.
+* Able to Process 40 high speed I/O control to the DUT
+* 2nS precision in timing measurement
+* Flexible hardware prototype and re-configurable controller design in Verilog HDL
+* Automatic latency detection and power measurement
+* Supports two modes of operation: 
   1. User interactive mode 
   1. Speed-test Mode 
 
