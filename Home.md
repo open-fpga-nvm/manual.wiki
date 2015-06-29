@@ -46,4 +46,4 @@ Specifically, the communication module is responsible for receiving the commands
  
 This wiki is full step by step tour, so that one can easily mimic this to build their own FPGA scheme, as a memory-controller either to characterize NVM or build any new NVM-system. This will also help in directing many FPGA based IC test and building any FPGA based prototype.
 
-If you feel that **Open-FPGA-NVM** is supportive to your own work, please refer our [NVM-FPGA]() paper. 
+If you feel that **Open-NVM** was helpful for your own work, please cite our [NVM-FPGA]() work. 
